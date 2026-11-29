@@ -48,11 +48,21 @@ Khi nhận được câu trả lời:
 <nội dung câu hỏi, giữ nguyên văn>
 ```
 
+### Câu hỏi (Tiếng Việt)
+```
+<bản dịch tiếng Việt của câu hỏi>
+```
+
 ### Trả lời
 <nội dung trả lời, giữ nguyên văn và nguyên markdown>
 
 ## Q2
 ### Câu hỏi
+```
+...
+```
+
+### Câu hỏi (Tiếng Việt)
 ```
 ...
 ```
@@ -63,7 +73,8 @@ Khi nhận được câu trả lời:
 
 Quy tắc:
 - Một dòng trống giữa các khối; các mục `## Qn` đánh số liên tục từ 1, không có dòng trống thừa ở cuối file.
-- **Câu hỏi** luôn nằm trong code block ba dấu backtick, giữ nguyên ngôn ngữ gốc (thường là tiếng Anh), không dịch, không sửa.
+- **Câu hỏi** luôn nằm trong code block ba dấu backtick, giữ nguyên ngôn ngữ gốc (thường là tiếng Anh), không sửa.
+- **Câu hỏi (Tiếng Việt)** nằm ngay sau câu hỏi gốc, cũng trong code block. Tự dịch sang tiếng Việt, đủ ý, giữ nguyên xuống dòng, danh sách, ký hiệu và nội dung trong dấu ngoặc kép (dịch sang tiếng Việt). Giữ nguyên các thuật ngữ kỹ thuật/tên riêng (ví dụ "Next Token Prediction", tên sản phẩm). Nếu câu hỏi gốc đã là tiếng Việt thì vẫn giữ mục này và chép lại nguyên văn.
 - **Trả lời** giữ nguyên văn của người dùng (tiếng Việt, danh sách, heading, code block, đậm/nghiêng...). Không viết lại, không tóm tắt, không thêm ý, không sửa lỗi nội dung. Chỉ được chuẩn hóa khoảng trắng thừa. Nếu câu trả lời chứa code block ba backtick, bao câu hỏi bằng số backtick nhiều hơn khi cần để không vỡ format.
 - Nếu một câu không có trả lời, vẫn giữ tiêu đề `### Trả lời` và để trống, không tự điền.
 - Nếu title thiếu, hoặc không có câu hỏi nào, hỏi lại đúng phần thiếu đó, không tự bịa.

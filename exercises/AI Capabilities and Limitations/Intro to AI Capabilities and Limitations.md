@@ -6,6 +6,11 @@
 List 4–6 tasks you've actually used AI for in the last two weeks. If you haven't used AI much yet, list tasks you'd like to use it for. Be specific: "drafted a client email explaining a project delay" tells you something. "Writing" doesn't.
 ```
 
+### Câu hỏi (Tiếng Việt)
+```
+Liệt kê 4–6 tác vụ bạn thực sự đã dùng AI để làm trong hai tuần qua. Nếu bạn chưa dùng AI nhiều, hãy liệt kê những tác vụ bạn muốn dùng AI để làm. Hãy cụ thể: "soạn email gửi khách hàng giải thích việc dự án bị trễ" cho ta biết nhiều điều. "Viết lách" thì không.
+```
+
 ### Trả lời
 1. **Azure Function App:** Viết một Azure Function App bằng Python để nhận `page` và `page_size`, rồi trả về dữ liệu có phân trang. 
 2. **Azure Databricks:** Viết notebook PySpark đọc dữ liệu từ bảng Azure Datalake và có thể ghi theo 1 trong 3 cơ chế: overwrite, merge, delete + append.
@@ -18,6 +23,11 @@ List 4–6 tasks you've actually used AI for in the last two weeks. If you haven
 For each task, note one line: did the output land on the first try, or did you need to rework it before it was usable? Don't overthink this. A quick gut check is fine.
 ```
 
+### Câu hỏi (Tiếng Việt)
+```
+Với mỗi tác vụ, ghi một dòng: kết quả đầu ra có đạt ngay lần đầu, hay bạn phải chỉnh sửa lại trước khi dùng được? Đừng nghĩ quá nhiều. Cảm nhận nhanh là đủ.
+```
+
 ### Trả lời
 Các output trên cần tinh chỉnh trước khi có thể đưa vào sử dụng.
 
@@ -25,6 +35,11 @@ Các output trên cần tinh chỉnh trước khi có thể đưa vào sử dụ
 ### Câu hỏi
 ```
 Now share your list with Claude (or any AI assistant) and ask: "For each of these tasks, what's one way this could go wrong if I'm not paying attention?" See if the failure modes it names feel relatable. If they don't, push back: "That doesn't match my experience. Here's what actually went wrong..."
+```
+
+### Câu hỏi (Tiếng Việt)
+```
+Bây giờ hãy chia sẻ danh sách của bạn với Claude (hoặc bất kỳ trợ lý AI nào) và hỏi: "Với từng tác vụ này, có một cách nào mà nó có thể đi sai nếu tôi không để ý?" Xem các kiểu thất bại mà nó nêu ra có gần gũi với bạn không. Nếu không, hãy phản bác: "Điều đó không khớp với trải nghiệm của tôi. Đây là những gì thực sự đã sai..."
 ```
 
 ### Trả lời
