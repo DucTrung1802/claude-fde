@@ -1,6 +1,6 @@
 ---
 name: new-exercise
-description: Tạo file bài tập .md trong thư mục exercises/ của một chủ đề (ví dụ "AI Capabilities and Limitations/exercises/") từ một title và một bộ câu hỏi/trả lời, theo đúng format của "Intro to AI Capabilities and Limitations.md". Dùng khi người dùng gõ /new-exercise hoặc muốn tạo file exercise mới.
+description: Tạo file bài tập .md trong thư mục exercises/ của một chủ đề (ví dụ "1. AI Capabilities and Limitations/exercises/") từ một title và một bộ câu hỏi/trả lời, theo đúng format của "Intro to AI Capabilities and Limitations.md". Dùng khi người dùng gõ /new-exercise hoặc muốn tạo file exercise mới.
 disable-model-invocation: true
 ---
 
@@ -37,7 +37,7 @@ Khi nhận được câu trả lời:
    - Nếu người dùng không nêu chủ đề: nếu ở gốc repo chỉ có đúng một thư mục chủ đề (có thư mục con `exercises/`) thì dùng nó; ngược lại hỏi lại đúng phần thiếu. Nêu rõ lựa chọn này ở bước báo cáo.
    - Giữ nguyên dấu cách và chữ hoa trong title/tên chủ đề. Chỉ bỏ các ký tự không hợp lệ trong tên file Windows (`\ / : * ? " < > |`).
    - Nếu file đã tồn tại, **không ghi đè**: hỏi người dùng muốn ghi đè hay đổi tên.
-2. **Nội dung:** đúng format dưới đây (xem file mẫu `AI Capabilities and Limitations/exercises/Intro to AI Capabilities and Limitations.md`).
+2. **Nội dung:** đúng format dưới đây (xem file mẫu `1. AI Capabilities and Limitations/exercises/Intro to AI Capabilities and Limitations.md`).
 
 ````markdown
 # <Title>
