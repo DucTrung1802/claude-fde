@@ -1,6 +1,6 @@
 ---
 name: new-exercise
-description: Tạo file bài tập .md trong thư mục exercises/ từ một title và một bộ câu hỏi/trả lời, theo đúng format của "Intro to AI Capabilities and Limitations.md". Dùng khi người dùng gõ /new-exercise hoặc muốn tạo file exercise mới.
+description: Tạo file bài tập .md trong thư mục exercises/ của một chủ đề (ví dụ "AI Capabilities and Limitations/exercises/") từ một title và một bộ câu hỏi/trả lời, theo đúng format của "Intro to AI Capabilities and Limitations.md". Dùng khi người dùng gõ /new-exercise hoặc muốn tạo file exercise mới.
 disable-model-invocation: true
 ---
 
@@ -16,7 +16,7 @@ Không đọc file, không gọi tool nào trước. Gửi đúng tin nhắn sau
 Gửi mình toàn bộ trong 1 tin nhắn nhé:
 
 **Title:** <tên bài tập, cũng là tên file>
-**Thư mục:** <tùy chọn — thư mục con trong exercises/, ví dụ "AI Capabilities and Limitations">
+**Chủ đề:** <tùy chọn — thư mục chủ đề ở gốc repo, ví dụ "AI Capabilities and Limitations">
 
 **Q1**
 Câu hỏi: ...
@@ -33,11 +33,11 @@ Trả lời: ...
 
 Khi nhận được câu trả lời:
 
-1. **Đường dẫn:** `exercises/<Thư mục>/<Title>.md`.
-   - Nếu người dùng không nêu thư mục: nếu `exercises/` chỉ có đúng một thư mục con thì dùng nó; ngược lại ghi thẳng vào `exercises/`. Nêu rõ lựa chọn này ở bước báo cáo.
-   - Giữ nguyên dấu cách và chữ hoa trong title/tên thư mục. Chỉ bỏ các ký tự không hợp lệ trong tên file Windows (`\ / : * ? " < > |`).
+1. **Đường dẫn:** `<Chủ đề>/exercises/<Title>.md`.
+   - Nếu người dùng không nêu chủ đề: nếu ở gốc repo chỉ có đúng một thư mục chủ đề (có thư mục con `exercises/`) thì dùng nó; ngược lại hỏi lại đúng phần thiếu. Nêu rõ lựa chọn này ở bước báo cáo.
+   - Giữ nguyên dấu cách và chữ hoa trong title/tên chủ đề. Chỉ bỏ các ký tự không hợp lệ trong tên file Windows (`\ / : * ? " < > |`).
    - Nếu file đã tồn tại, **không ghi đè**: hỏi người dùng muốn ghi đè hay đổi tên.
-2. **Nội dung:** đúng format dưới đây (xem file mẫu `exercises/AI Capabilities and Limitations/Intro to AI Capabilities and Limitations.md`).
+2. **Nội dung:** đúng format dưới đây (xem file mẫu `AI Capabilities and Limitations/exercises/Intro to AI Capabilities and Limitations.md`).
 
 ````markdown
 # <Title>
