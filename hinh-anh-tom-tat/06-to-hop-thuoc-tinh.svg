@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" font-family="Arial, Helvetica, sans-serif">
+  <rect width="900" height="390" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">Phần lớn lỗi là sự giao thoa của hai thuộc tính</text>
+
+  <text x="155" y="60" text-anchor="middle" font-size="12" fill="#6b7280">Biểu hiện lỗi</text>
+  <text x="455" y="60" text-anchor="middle" font-size="12" fill="#6b7280">Thuộc tính 1</text>
+  <text x="745" y="60" text-anchor="middle" font-size="12" fill="#6b7280">Thuộc tính 2</text>
+
+  <!-- Row 1 -->
+  <rect x="30" y="72" width="250" height="52" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="155" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#7f1d1d">Trích dẫn bịa đặt</text>
+  <text x="305" y="104" text-anchor="middle" font-size="22" fill="#374151">=</text>
+  <rect x="330" y="72" width="250" height="52" rx="26" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="455" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">Next Token Prediction</text>
+  <text x="600" y="104" text-anchor="middle" font-size="22" fill="#374151">+</text>
+  <rect x="620" y="72" width="250" height="52" rx="26" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="745" y="103" text-anchor="middle" font-size="14" font-weight="bold" fill="#4c1d95">Knowledge</text>
+
+  <!-- Row 2 -->
+  <rect x="30" y="142" width="250" height="52" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="155" y="173" text-anchor="middle" font-size="13" font-weight="bold" fill="#7f1d1d">Trôi hướng trong hội thoại dài</text>
+  <text x="305" y="174" text-anchor="middle" font-size="22" fill="#374151">=</text>
+  <rect x="330" y="142" width="250" height="52" rx="26" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="455" y="173" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">Working Memory</text>
+  <text x="600" y="174" text-anchor="middle" font-size="22" fill="#374151">+</text>
+  <rect x="620" y="142" width="250" height="52" rx="26" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="745" y="173" text-anchor="middle" font-size="14" font-weight="bold" fill="#4c1d95">Steerability</text>
+
+  <!-- Row 3 -->
+  <rect x="30" y="212" width="250" height="52" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="155" y="243" text-anchor="middle" font-size="14" font-weight="bold" fill="#7f1d1d">Tính sai nhưng tự tin</text>
+  <text x="305" y="244" text-anchor="middle" font-size="22" fill="#374151">=</text>
+  <rect x="330" y="212" width="250" height="52" rx="26" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="455" y="243" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">Next Token Prediction</text>
+  <text x="600" y="244" text-anchor="middle" font-size="22" fill="#374151">+</text>
+  <rect x="620" y="212" width="250" height="52" rx="26" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="745" y="243" text-anchor="middle" font-size="14" font-weight="bold" fill="#4c1d95">Steerability</text>
+
+  <!-- Row 4 -->
+  <rect x="30" y="282" width="250" height="52" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="155" y="313" text-anchor="middle" font-size="14" font-weight="bold" fill="#7f1d1d">Đồng ý với tiền đề sai</text>
+  <text x="305" y="314" text-anchor="middle" font-size="22" fill="#374151">=</text>
+  <rect x="330" y="282" width="250" height="52" rx="26" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="455" y="304" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">Xu hướng nịnh (sycophancy)</text>
+  <text x="600" y="314" text-anchor="middle" font-size="22" fill="#374151">+</text>
+  <rect x="620" y="282" width="250" height="52" rx="26" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="745" y="313" text-anchor="middle" font-size="14" font-weight="bold" fill="#4c1d95">Next Token Prediction</text>
+
+  <text x="450" y="368" text-anchor="middle" font-size="13" fill="#374151">Khi gặp lỗi: nhận ra loại lỗi → xác định vị trí trên dải liên tục → phản ứng phù hợp.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <rect width="900" height="300" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">Next Token Prediction: dự đoán từ tiếp theo, viết từng từ một</text>
+
+  <!-- Input -->
+  <rect x="30" y="70" width="220" height="130" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="140" y="110" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e3a8a">Mọi thứ đã viết</text>
+  <text x="140" y="132" text-anchor="middle" font-size="13" fill="#111827">cho đến thời điểm này</text>
+  <line x1="256" y1="135" x2="286" y2="135" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Distribution -->
+  <rect x="290" y="60" width="270" height="160" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="425" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#92400e">Phân phối xác suất</text>
+  <text x="305" y="122" font-size="12" fill="#111827">Ứng viên 1</text>
+  <rect x="390" y="108" width="140" height="16" rx="4" fill="#f59e0b"/>
+  <text x="305" y="152" font-size="12" fill="#111827">Ứng viên 2</text>
+  <rect x="390" y="138" width="90" height="16" rx="4" fill="#fcd34d"/>
+  <text x="305" y="182" font-size="12" fill="#111827">Ứng viên 3</text>
+  <rect x="390" y="168" width="45" height="16" rx="4" fill="#fde68a"/>
+  <text x="425" y="208" text-anchor="middle" font-size="12" fill="#78350f">Lấy mẫu theo xác suất (minh họa)</text>
+  <line x1="566" y1="135" x2="596" y2="135" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Output -->
+  <rect x="600" y="70" width="270" height="130" rx="14" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="735" y="108" text-anchor="middle" font-size="14" fill="#111827">Chọn một từ, thêm vào chuỗi,</text>
+  <text x="735" y="128" text-anchor="middle" font-size="14" fill="#111827">rồi lặp lại với chuỗi mới</text>
+  <text x="735" y="166" text-anchor="middle" font-size="15" font-weight="bold" fill="#15803d">Không tra cứu, mà viết</text>
+
+  <text x="450" y="268" text-anchor="middle" font-size="13" fill="#374151">Giống bộ tự động hoàn thành (autocomplete) hơn là một công cụ tìm kiếm.</text>
+</svg>
