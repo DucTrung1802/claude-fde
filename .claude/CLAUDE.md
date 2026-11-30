@@ -37,7 +37,7 @@ Chủ đề trước đã làm xong ở `1. AI Capabilities and Limitations/`. D
 ## Trạng thái
 
 - [x] Tạo thư mục `summary/` và `documents/` (mỗi thư mục có `.gitkeep` để git giữ lại khi còn trống).
-- [ ] Xem bài học đầu tiên "Welcome to AI Fluency for builders" và tóm tắt vào `summary/Welcome to AI Fluency for builders.md`.
+- [x] Xem bài học đầu tiên "Welcome to AI Fluency for builders" và tóm tắt vào `summary/Welcome to AI Fluency for builders.md`.
 - [ ] Các bài học còn lại.
 
 Cập nhật danh sách này sau mỗi bài hoàn thành.

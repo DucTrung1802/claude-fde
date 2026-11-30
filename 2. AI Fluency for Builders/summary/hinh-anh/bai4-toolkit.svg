@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" font-family="Arial, Helvetica, sans-serif">
+  <rect width="900" height="470" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">Builder's toolkit: AI mạnh ở đâu, yếu ở đâu</text>
+
+  <text x="519" y="90" text-anchor="middle" font-size="12" font-weight="bold" fill="#15803d">▼ AI mạnh nhất ở đây</text>
+
+  <!-- Cột 1: Empathy (weak) -->
+  <rect x="58" y="230" width="100" height="70" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="108" y="270" text-anchor="middle" font-size="12" font-weight="bold" fill="#991b1b">AI WEAK</text>
+
+  <!-- Cột 2: Design (moderate) -->
+  <rect x="195" y="170" width="100" height="130" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="245" y="240" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">AI MODERATE</text>
+
+  <!-- Cột 3: Architecture (moderate) -->
+  <rect x="332" y="170" width="100" height="130" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="382" y="240" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">AI MODERATE</text>
+
+  <!-- Cột 4: Implementation (strong) -->
+  <rect x="469" y="100" width="100" height="200" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="519" y="205" text-anchor="middle" font-size="12" font-weight="bold" fill="#14532d">AI STRONG</text>
+
+  <!-- Cột 5: Judgment (weak) -->
+  <rect x="606" y="230" width="100" height="70" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="656" y="270" text-anchor="middle" font-size="12" font-weight="bold" fill="#991b1b">AI WEAK</text>
+
+  <!-- Cột 6: Shipping (moderate) -->
+  <rect x="743" y="170" width="100" height="130" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="793" y="240" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">AI MODERATE</text>
+
+  <line x1="40" y1="300" x2="860" y2="300" stroke="#374151" stroke-width="2"/>
+
+  <!-- Nhãn -->
+  <text x="108" y="320" text-anchor="middle" font-size="11" fill="#6b7280">BƯỚC 1/6</text>
+  <text x="108" y="339" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">Empathy</text>
+  <text x="108" y="357" text-anchor="middle" font-size="11" fill="#374151">Hiểu người mình</text>
+  <text x="108" y="371" text-anchor="middle" font-size="11" fill="#374151">build cho</text>
+
+  <text x="245" y="320" text-anchor="middle" font-size="11" fill="#6b7280">BƯỚC 2/6</text>
+  <text x="245" y="339" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">Design</text>
+  <text x="245" y="357" text-anchor="middle" font-size="11" fill="#374151">Nên build gì,</text>
+  <text x="245" y="371" text-anchor="middle" font-size="11" fill="#374151">và vì sao</text>
+
+  <text x="382" y="320" text-anchor="middle" font-size="11" fill="#6b7280">BƯỚC 3/6</text>
+  <text x="382" y="339" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">Architecture</text>
+  <text x="382" y="357" text-anchor="middle" font-size="11" fill="#374151">Cấu trúc hệ thống</text>
+  <text x="382" y="371" text-anchor="middle" font-size="11" fill="#374151">chịu được điều kiện thực</text>
+
+  <text x="519" y="320" text-anchor="middle" font-size="11" fill="#6b7280">BƯỚC 4/6</text>
+  <text x="519" y="339" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">Implementation</text>
+  <text x="519" y="357" text-anchor="middle" font-size="11" fill="#374151">Viết, debug và</text>
+  <text x="519" y="371" text-anchor="middle" font-size="11" fill="#374151">lặp lại code</text>
+
+  <text x="656" y="320" text-anchor="middle" font-size="11" fill="#6b7280">BƯỚC 5/6</text>
+  <text x="656" y="339" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">Judgment</text>
+  <text x="656" y="357" text-anchor="middle" font-size="11" fill="#374151">Đúng? Đủ tốt?</text>
+  <text x="656" y="371" text-anchor="middle" font-size="11" fill="#374151">Đáng ship?</text>
+
+  <text x="793" y="320" text-anchor="middle" font-size="11" fill="#6b7280">BƯỚC 6/6</text>
+  <text x="793" y="339" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">Shipping</text>
+  <text x="793" y="357" text-anchor="middle" font-size="11" fill="#374151">Đưa tới người dùng</text>
+  <text x="793" y="371" text-anchor="middle" font-size="11" fill="#374151">và lặp lại</text>
+
+  <text x="450" y="403" text-anchor="middle" font-size="11" fill="#6b7280">Chiều cao cột chỉ minh hoạ thứ bậc: weak &lt; moderate &lt; strong (mức theo widget của bài)</text>
+  <text x="450" y="428" text-anchor="middle" font-size="12" fill="#374151">Video: AI mạnh nhất ở giữa toolkit (Implementation), yếu nhất ở các rìa (Empathy, Judgment, Shipping),</text>
+  <text x="450" y="446" text-anchor="middle" font-size="12" fill="#374151">nơi công việc của con người nằm. Widget xếp Shipping ở mức moderate.</text>
+</svg>

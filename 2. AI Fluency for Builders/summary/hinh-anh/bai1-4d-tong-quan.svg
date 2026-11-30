@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 900 370" font-family="Arial, Helvetica, sans-serif">
+  <rect width="900" height="370" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">4D Framework: bốn năng lực nằm dưới mọi cộng tác với AI</text>
+
+  <!-- Delegation -->
+  <rect x="25" y="55" width="205" height="255" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="127.5" y="88" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3a8a">Delegation</text>
+  <text x="127.5" y="112" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">Giao gì cho AI?</text>
+  <text x="127.5" y="145" text-anchor="middle" font-size="13" fill="#111827">Phân rã vấn đề thành các</text>
+  <text x="127.5" y="165" text-anchor="middle" font-size="13" fill="#111827">phần, rồi quyết định AI</text>
+  <text x="127.5" y="185" text-anchor="middle" font-size="13" fill="#111827">giữ vai trò gì ở từng</text>
+  <text x="127.5" y="205" text-anchor="middle" font-size="13" fill="#111827">giai đoạn.</text>
+  <line x1="45" y1="225" x2="210" y2="225" stroke="#2563eb" stroke-width="1" opacity="0.4"/>
+  <text x="127.5" y="249" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">Implementation: thường ổn</text>
+  <text x="127.5" y="269" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">Judgment: thường không nên</text>
+
+  <!-- Description -->
+  <rect x="240" y="55" width="205" height="255" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="342.5" y="88" text-anchor="middle" font-size="16" font-weight="bold" fill="#92400e">Description</text>
+  <text x="342.5" y="112" text-anchor="middle" font-size="13" font-weight="bold" fill="#b45309">Truyền đủ mọi đầu vào</text>
+  <text x="342.5" y="145" text-anchor="middle" font-size="13" fill="#111827">Đảm bảo mọi đầu vào (user</text>
+  <text x="342.5" y="165" text-anchor="middle" font-size="13" fill="#111827">voice, requirements, tech</text>
+  <text x="342.5" y="185" text-anchor="middle" font-size="13" fill="#111827">specs) đều đi vào được</text>
+  <text x="342.5" y="205" text-anchor="middle" font-size="13" fill="#111827">phần implementation.</text>
+  <line x1="260" y1="225" x2="425" y2="225" stroke="#d97706" stroke-width="1" opacity="0.4"/>
+  <text x="342.5" y="249" text-anchor="middle" font-size="13" font-weight="bold" fill="#b45309">Thiếu một input sẽ lan</text>
+  <text x="342.5" y="269" text-anchor="middle" font-size="13" font-weight="bold" fill="#b45309">xuống các khâu phía sau</text>
+
+  <!-- Discernment -->
+  <rect x="455" y="55" width="205" height="255" rx="14" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="557.5" y="88" text-anchor="middle" font-size="16" font-weight="bold" fill="#14532d">Discernment</text>
+  <text x="557.5" y="112" text-anchor="middle" font-size="13" font-weight="bold" fill="#15803d">Đánh giá thứ AI đưa ra</text>
+  <text x="557.5" y="145" text-anchor="middle" font-size="13" fill="#111827">Không chỉ “có chạy không”</text>
+  <text x="557.5" y="165" text-anchor="middle" font-size="13" fill="#111827">mà là: chạy tốt? đúng vấn</text>
+  <text x="557.5" y="185" text-anchor="middle" font-size="13" fill="#111827">đề? dễ dùng? responsible?</text>
+  <line x1="475" y1="225" x2="640" y2="225" stroke="#16a34a" stroke-width="1" opacity="0.4"/>
+  <text x="557.5" y="249" text-anchor="middle" font-size="13" font-weight="bold" fill="#15803d">Bắt lỗ hổng của AI trước</text>
+  <text x="557.5" y="269" text-anchor="middle" font-size="13" font-weight="bold" fill="#15803d">khi người dùng thấy</text>
+
+  <!-- Diligence -->
+  <rect x="670" y="55" width="205" height="255" rx="14" fill="#faf5ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="772.5" y="88" text-anchor="middle" font-size="16" font-weight="bold" fill="#4c1d95">Diligence</text>
+  <text x="772.5" y="112" text-anchor="middle" font-size="13" font-weight="bold" fill="#7c3aed">Chịu trách nhiệm đến cùng</text>
+  <text x="772.5" y="145" text-anchor="middle" font-size="13" fill="#111827">Sở hữu outcome, không chỉ</text>
+  <text x="772.5" y="165" text-anchor="middle" font-size="13" fill="#111827">output; gồm cả thực tế khi</text>
+  <text x="772.5" y="185" text-anchor="middle" font-size="13" fill="#111827">ship: migrations, rate</text>
+  <text x="772.5" y="205" text-anchor="middle" font-size="13" fill="#111827">limiting, monitoring.</text>
+  <line x1="690" y1="225" x2="855" y2="225" stroke="#7c3aed" stroke-width="1" opacity="0.4"/>
+  <text x="772.5" y="249" text-anchor="middle" font-size="13" font-weight="bold" fill="#7c3aed">Prototype freely,</text>
+  <text x="772.5" y="269" text-anchor="middle" font-size="13" font-weight="bold" fill="#7c3aed">ship selectively</text>
+
+  <text x="450" y="345" text-anchor="middle" font-size="13" fill="#374151">Quy tắc xuyên suốt: delegate implementation thì thường an toàn, delegate judgment thì thường không.</text>
+</svg>

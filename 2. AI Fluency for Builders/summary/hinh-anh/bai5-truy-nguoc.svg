@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="435" viewBox="0 0 900 435" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <rect width="900" height="435" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">Khi sản phẩm trượt mục tiêu: lần ngược Description Chain</text>
+
+  <!-- Triệu chứng -->
+  <rect x="120" y="48" width="660" height="62" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="450" y="74" text-anchor="middle" font-size="14" font-weight="bold" fill="#991b1b">Triệu chứng: code chạy, test pass, nhưng người dùng vẫn không hài lòng</text>
+  <text x="450" y="96" text-anchor="middle" font-size="12" fill="#111827">Đây không phải bug mà là Description failure, thường nằm ở phía trên prompt</text>
+
+  <line x1="450" y1="113" x2="450" y2="147" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="465" y="135" font-size="11" fill="#374151">tìm mắt xích đã gãy</text>
+
+  <!-- 1 -->
+  <rect x="20" y="150" width="195" height="150" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="117.5" y="174" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">User understanding</text>
+  <text x="117.5" y="191" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">failure</text>
+  <text x="117.5" y="218" text-anchor="middle" font-size="12" fill="#111827">Chưa từng thật sự nghe</text>
+  <text x="117.5" y="235" text-anchor="middle" font-size="12" fill="#111827">được người dùng cần gì</text>
+  <text x="117.5" y="252" text-anchor="middle" font-size="12" fill="#111827">ngay từ đầu</text>
+  <text x="117.5" y="288" text-anchor="middle" font-size="11" font-weight="bold" fill="#475569">mắt xích: User voice</text>
+
+  <!-- 2 -->
+  <rect x="240" y="150" width="195" height="150" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="337.5" y="174" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">Requirement</text>
+  <text x="337.5" y="191" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">failure</text>
+  <text x="337.5" y="218" text-anchor="middle" font-size="12" fill="#111827">Nghe đúng người dùng,</text>
+  <text x="337.5" y="235" text-anchor="middle" font-size="12" fill="#111827">nhưng định phạm vi</text>
+  <text x="337.5" y="252" text-anchor="middle" font-size="12" fill="#111827">(scope) sai</text>
+  <text x="337.5" y="288" text-anchor="middle" font-size="11" font-weight="bold" fill="#2563eb">mắt xích: Product requirement</text>
+
+  <!-- 3 -->
+  <rect x="460" y="150" width="195" height="150" rx="12" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="557.5" y="174" text-anchor="middle" font-size="13" font-weight="bold" fill="#164e63">Spec</text>
+  <text x="557.5" y="191" text-anchor="middle" font-size="13" font-weight="bold" fill="#164e63">failure</text>
+  <text x="557.5" y="218" text-anchor="middle" font-size="12" fill="#111827">Requirement đúng, nhưng</text>
+  <text x="557.5" y="235" text-anchor="middle" font-size="12" fill="#111827">bản dịch kỹ thuật làm</text>
+  <text x="557.5" y="252" text-anchor="middle" font-size="12" fill="#111827">mất đi điều gì đó</text>
+  <text x="557.5" y="288" text-anchor="middle" font-size="11" font-weight="bold" fill="#0891b2">mắt xích: Technical spec</text>
+
+  <!-- 4 -->
+  <rect x="680" y="150" width="195" height="150" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="777.5" y="174" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">Prompt</text>
+  <text x="777.5" y="191" text-anchor="middle" font-size="13" font-weight="bold" fill="#14532d">failure</text>
+  <text x="777.5" y="218" text-anchor="middle" font-size="12" fill="#111827">Mọi thứ phía trên đều</text>
+  <text x="777.5" y="235" text-anchor="middle" font-size="12" fill="#111827">vững; bạn chỉ chỉ dẫn</text>
+  <text x="777.5" y="252" text-anchor="middle" font-size="12" fill="#111827">AI kém</text>
+  <text x="777.5" y="288" text-anchor="middle" font-size="11" font-weight="bold" fill="#16a34a">mắt xích: AI instruction</text>
+
+  <!-- Mũi tên ngược -->
+  <line x1="860" y1="322" x2="40" y2="322" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="450" y="342" text-anchor="middle" font-size="11" fill="#374151">lần ngược về các mắt xích phía trên</text>
+
+  <!-- Test -->
+  <rect x="20" y="360" width="855" height="62" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="447.5" y="384" text-anchor="middle" font-size="14" font-weight="bold" fill="#065f46">Test cũng là Description: chỉ có pass hoặc fail, không thể hiểu sai</text>
+  <text x="447.5" y="406" text-anchor="middle" font-size="12" fill="#111827">Test pass mà người dùng không hài lòng → test đã mô tả sai điều cần mô tả; giờ bạn biết chính xác chỗ cần tìm trong chuỗi</text>
+</svg>

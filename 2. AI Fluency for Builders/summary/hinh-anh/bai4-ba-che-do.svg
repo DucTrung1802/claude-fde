@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="285" viewBox="0 0 900 285" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <rect width="900" height="285" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">Delegation Plan: chọn một trong ba chế độ cộng tác cho mỗi capability</text>
+
+  <!-- Automation -->
+  <rect x="30" y="50" width="240" height="105" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="150" y="82" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3a8a">Automation</text>
+  <text x="150" y="115" text-anchor="middle" font-size="14" font-weight="bold" fill="#2563eb">AI làm, bạn kiểm tra</text>
+
+  <!-- Augmentation -->
+  <rect x="330" y="50" width="240" height="105" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="450" y="82" text-anchor="middle" font-size="16" font-weight="bold" fill="#92400e">Augmentation</text>
+  <text x="450" y="115" text-anchor="middle" font-size="14" font-weight="bold" fill="#b45309">Bạn và AI cùng làm</text>
+
+  <!-- Agency -->
+  <rect x="630" y="50" width="240" height="105" rx="14" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="750" y="82" text-anchor="middle" font-size="16" font-weight="bold" fill="#14532d">Agency</text>
+  <text x="750" y="110" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">AI hoạt động với mức tự chủ</text>
+  <text x="750" y="130" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">trong ranh giới do bạn đặt</text>
+
+  <line x1="450" y1="160" x2="450" y2="188" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="450" y="206" text-anchor="middle" font-size="13" fill="#374151">Bảng 6 hàng, mỗi hàng một capability: chọn 1 trong 3 chế độ ở trên</text>
+
+  <!-- Sáu capability -->
+  <rect x="30" y="222" width="126" height="34" rx="17" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="93" y="244" text-anchor="middle" font-size="13" fill="#111827">Empathy</text>
+  <rect x="170" y="222" width="126" height="34" rx="17" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="233" y="244" text-anchor="middle" font-size="13" fill="#111827">Design</text>
+  <rect x="310" y="222" width="126" height="34" rx="17" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="373" y="244" text-anchor="middle" font-size="13" fill="#111827">Architecture</text>
+  <rect x="450" y="222" width="126" height="34" rx="17" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="513" y="244" text-anchor="middle" font-size="13" fill="#111827">Implementation</text>
+  <rect x="590" y="222" width="126" height="34" rx="17" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="653" y="244" text-anchor="middle" font-size="13" fill="#111827">Judgment</text>
+  <rect x="730" y="222" width="126" height="34" rx="17" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="793" y="244" text-anchor="middle" font-size="13" fill="#111827">Shipping</text>
+</svg>

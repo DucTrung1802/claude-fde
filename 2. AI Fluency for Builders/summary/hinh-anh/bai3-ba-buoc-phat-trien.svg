@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="375" viewBox="0 0 900 375" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <rect width="900" height="375" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">Ba bước phát triển làm nên LLM hiện đại</text>
+
+  <!-- 1 -->
+  <rect x="30" y="50" width="260" height="100" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="160" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e3a8a">1. Thuật toán &amp; kiến trúc</text>
+  <text x="160" y="102" text-anchor="middle" font-size="13" fill="#111827">Transformer (2017): xử lý chuỗi</text>
+  <text x="160" y="120" text-anchor="middle" font-size="13" fill="#111827">văn bản, giữ quan hệ giữa các từ</text>
+  <text x="160" y="138" text-anchor="middle" font-size="13" fill="#111827">trong đoạn dài</text>
+
+  <!-- 2 -->
+  <rect x="320" y="50" width="260" height="100" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="450" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#92400e">2. Dữ liệu số</text>
+  <text x="450" y="102" text-anchor="middle" font-size="13" fill="#111827">Website, code repository và các</text>
+  <text x="450" y="120" text-anchor="middle" font-size="13" fill="#111827">văn bản đại diện cho tri thức</text>
+  <text x="450" y="138" text-anchor="middle" font-size="13" fill="#111827">và giao tiếp của con người</text>
+
+  <!-- 3 -->
+  <rect x="610" y="50" width="260" height="100" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="740" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#14532d">3. Sức mạnh tính toán</text>
+  <text x="740" y="102" text-anchor="middle" font-size="13" fill="#111827">GPU, TPU và mạng tính toán</text>
+  <text x="740" y="120" text-anchor="middle" font-size="13" fill="#111827">phân tán (clusters) cho phép</text>
+  <text x="740" y="138" text-anchor="middle" font-size="13" fill="#111827">huấn luyện trên lượng dữ liệu đó</text>
+
+  <line x1="160" y1="153" x2="160" y2="187" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="450" y1="153" x2="450" y2="187" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="740" y1="153" x2="740" y2="187" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Scaling laws -->
+  <rect x="30" y="190" width="840" height="62" rx="12" fill="#faf5ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="450" y="215" text-anchor="middle" font-size="15" font-weight="bold" fill="#4c1d95">Scaling laws</text>
+  <text x="450" y="238" text-anchor="middle" font-size="13" fill="#111827">Model càng lớn, càng nhiều dữ liệu và compute thì hiệu năng cải thiện theo cách có thể dự đoán</text>
+
+  <line x1="450" y1="255" x2="450" y2="287" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Emergent -->
+  <rect x="130" y="290" width="640" height="62" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="450" y="315" text-anchor="middle" font-size="15" font-weight="bold" fill="#991b1b">Emergent capabilities</text>
+  <text x="450" y="338" text-anchor="middle" font-size="13" fill="#111827">Năng lực không ai lập trình tường minh: lập luận từng bước, thích nghi với tác vụ mới</text>
+</svg>
