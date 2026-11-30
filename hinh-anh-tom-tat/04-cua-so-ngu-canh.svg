@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="900" height="390" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#111827">Context window: mô hình chỉ chú ý vào những gì nằm trong đó</text>
+
+  <!-- Context window -->
+  <rect x="30" y="50" width="540" height="230" rx="16" fill="#f0f9ff" stroke="#0369a1" stroke-width="2"/>
+  <text x="50" y="78" font-size="15" font-weight="bold" fill="#0c4a6e">Context window (kích thước cố định)</text>
+
+  <rect x="55" y="95" width="240" height="50" rx="10" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="175" y="125" text-anchor="middle" font-size="14" fill="#111827">Chỉ dẫn của bạn</text>
+  <rect x="315" y="95" width="240" height="50" rx="10" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="435" y="125" text-anchor="middle" font-size="14" fill="#111827">Tài liệu tải lên</text>
+  <rect x="55" y="165" width="240" height="50" rx="10" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="175" y="195" text-anchor="middle" font-size="14" fill="#111827">Phản hồi trước của AI</text>
+  <rect x="315" y="165" width="240" height="50" rx="10" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="435" y="195" text-anchor="middle" font-size="14" fill="#111827">Hội thoại đang diễn ra</text>
+
+  <text x="300" y="250" text-anchor="middle" font-size="13" fill="#0c4a6e">Mô hình chỉ làm việc với nội dung trong cửa sổ này.</text>
+
+  <!-- Overflow -->
+  <line x1="300" y1="280" x2="300" y2="300" stroke="#dc2626" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="30" y="302" width="540" height="50" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="300" y="332" text-anchor="middle" font-size="14" font-weight="bold" fill="#b91c1c">Vượt giới hạn: phần đầu bị rơi khỏi cửa sổ</text>
+
+  <!-- Sessions -->
+  <rect x="620" y="50" width="250" height="110" rx="14" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="745" y="80" text-anchor="middle" font-size="15" font-weight="bold" fill="#374151">Phiên hôm qua</text>
+  <text x="745" y="106" text-anchor="middle" font-size="13" fill="#111827">Hội thoại đã kết thúc</text>
+  <text x="745" y="126" text-anchor="middle" font-size="13" fill="#111827">Cửa sổ ngữ cảnh đã trống</text>
+  <text x="745" y="146" text-anchor="middle" font-size="12" fill="#6b7280">(không ở lại giữa các phiên)</text>
+
+  <rect x="620" y="190" width="250" height="150" rx="14" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="745" y="220" text-anchor="middle" font-size="15" font-weight="bold" fill="#374151">Phiên hôm nay</text>
+  <text x="745" y="248" text-anchor="middle" font-size="13" fill="#111827">Bắt đầu với cửa sổ trống</text>
+  <text x="745" y="274" text-anchor="middle" font-size="13" fill="#b91c1c">Không nhớ phiên trước,</text>
+  <text x="745" y="292" text-anchor="middle" font-size="13" fill="#b91c1c">trừ khi có công cụ hoặc</text>
+  <text x="745" y="310" text-anchor="middle" font-size="13" fill="#b91c1c">tính năng hỗ trợ việc đó</text>
+
+  <text x="450" y="378" text-anchor="middle" font-size="13" fill="#374151">Hai hệ quả: (1) giới hạn kích thước cứng; (2) mặc định không nhớ giữa các phiên.</text>
+</svg>
