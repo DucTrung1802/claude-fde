@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="435" viewBox="0 0 900 435" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <rect width="900" height="435" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">Hai vòng lặp của 4D Framework</text>
+
+  <!-- Vòng ngoài -->
+  <rect x="20" y="55" width="860" height="335" rx="18" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="38" y="79" font-size="13" font-weight="bold" fill="#374151">OUTER LOOP · quanh việc dùng AI</text>
+
+  <!-- Vòng trong -->
+  <rect x="235" y="125" width="430" height="160" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="450" y="147" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151">INNER LOOP · tương tác hằng ngày</text>
+
+  <!-- Delegation -->
+  <rect x="40" y="165" width="175" height="100" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="127.5" y="195" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e3a8a">Delegation</text>
+  <text x="127.5" y="220" text-anchor="middle" font-size="12" fill="#111827">Việc nào do người,</text>
+  <text x="127.5" y="238" text-anchor="middle" font-size="12" fill="#111827">việc nào do AI</text>
+
+  <!-- Diligence -->
+  <rect x="685" y="165" width="175" height="100" rx="12" fill="#faf5ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="772.5" y="195" text-anchor="middle" font-size="15" font-weight="bold" fill="#4c1d95">Diligence</text>
+  <text x="772.5" y="220" text-anchor="middle" font-size="12" fill="#111827">Chọn công cụ, minh bạch</text>
+  <text x="772.5" y="238" text-anchor="middle" font-size="12" fill="#111827">về AI, nhận trách nhiệm</text>
+
+  <!-- Description -->
+  <rect x="250" y="165" width="130" height="90" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="315" y="193" text-anchor="middle" font-size="15" font-weight="bold" fill="#92400e">Description</text>
+  <text x="315" y="216" text-anchor="middle" font-size="12" fill="#111827">nói rõ muốn gì</text>
+  <text x="315" y="234" text-anchor="middle" font-size="12" fill="#111827">(output, cách làm)</text>
+
+  <!-- Discernment -->
+  <rect x="520" y="165" width="130" height="90" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="585" y="193" text-anchor="middle" font-size="15" font-weight="bold" fill="#14532d">Discernment</text>
+  <text x="585" y="216" text-anchor="middle" font-size="12" fill="#111827">đánh giá output</text>
+  <text x="585" y="234" text-anchor="middle" font-size="12" fill="#111827">và cách AI làm</text>
+
+  <!-- Mũi tên vòng trong -->
+  <line x1="383" y1="198" x2="517" y2="198" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="450" y="190" text-anchor="middle" font-size="11" fill="#374151">đánh giá kết quả</text>
+  <line x1="517" y1="236" x2="383" y2="236" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="450" y="254" text-anchor="middle" font-size="11" fill="#374151">tinh chỉnh mô tả</text>
+
+  <!-- Mũi tên vòng ngoài -->
+  <path d="M127.5,165 L127.5,102 L772.5,102 L772.5,162" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="450" y="94" text-anchor="middle" font-size="11" fill="#374151">giao việc có chủ đích → trách nhiệm về cách dùng</text>
+  <path d="M772.5,265 L772.5,345 L127.5,345 L127.5,268" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="450" y="367" text-anchor="middle" font-size="11" fill="#374151">thực hành diligent → quyết định giao việc thông minh hơn theo thời gian</text>
+
+  <text x="450" y="416" text-anchor="middle" font-size="13" fill="#374151">Vòng trong: mô tả → đánh giá → tinh chỉnh. Vòng ngoài: quyết định giao gì cho AI đi cùng trách nhiệm về cách dùng.</text>
+</svg>

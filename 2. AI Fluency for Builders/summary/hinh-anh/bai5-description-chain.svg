@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <rect width="900" height="410" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">Description Chain: từ giọng nói người dùng đến chỉ dẫn cho AI</text>
+
+  <!-- 1 User voice -->
+  <rect x="20" y="50" width="195" height="255" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="117.5" y="77" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">1 · User voice</text>
+  <text x="117.5" y="104" text-anchor="middle" font-size="12" fill="#111827">“I want to see wait times</text>
+  <text x="117.5" y="121" text-anchor="middle" font-size="12" fill="#111827">before I go to the clinic.”</text>
+  <text x="117.5" y="152" text-anchor="middle" font-size="12" font-weight="bold" fill="#475569">Chưa được nói ra:</text>
+  <text x="117.5" y="170" text-anchor="middle" font-size="12" fill="#111827">đã chờ 2 giờ, có trẻ trong</text>
+  <text x="117.5" y="187" text-anchor="middle" font-size="12" fill="#111827">xe, đang chọn giữa phòng</text>
+  <text x="117.5" y="204" text-anchor="middle" font-size="12" fill="#111827">khám và urgent care</text>
+  <line x1="38" y1="228" x2="197" y2="228" stroke="#475569" stroke-width="1" opacity="0.4"/>
+  <text x="117.5" y="250" text-anchor="middle" font-size="12" font-weight="bold" fill="#475569">Nguyên liệu thô:</text>
+  <text x="117.5" y="268" text-anchor="middle" font-size="12" font-weight="bold" fill="#475569">đúng, nhưng chưa</text>
+  <text x="117.5" y="286" text-anchor="middle" font-size="12" font-weight="bold" fill="#475569">build được</text>
+  <line x1="217" y1="175" x2="238" y2="175" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 2 Product requirement -->
+  <rect x="240" y="50" width="195" height="255" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="337.5" y="77" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">2 · Product requirement</text>
+  <text x="337.5" y="104" text-anchor="middle" font-size="12" fill="#111827">Xem thời gian chờ ước tính</text>
+  <text x="337.5" y="121" text-anchor="middle" font-size="12" fill="#111827">qua trang web mobile-friendly,</text>
+  <text x="337.5" y="138" text-anchor="middle" font-size="12" fill="#111827">cập nhật mỗi 5 phút</text>
+  <text x="337.5" y="170" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">Các quyết định đã đưa ra:</text>
+  <text x="337.5" y="188" text-anchor="middle" font-size="12" fill="#111827">web mobile, không phải app</text>
+  <text x="337.5" y="205" text-anchor="middle" font-size="12" fill="#111827">ước tính, không chính xác</text>
+  <text x="337.5" y="222" text-anchor="middle" font-size="12" fill="#111827">mỗi 5 phút, không real time</text>
+  <line x1="258" y1="240" x2="417" y2="240" stroke="#2563eb" stroke-width="1" opacity="0.4"/>
+  <text x="337.5" y="265" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">Thu hẹp thành thứ</text>
+  <text x="337.5" y="283" text-anchor="middle" font-size="12" font-weight="bold" fill="#2563eb">đo được</text>
+  <line x1="437" y1="175" x2="458" y2="175" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 3 Technical spec -->
+  <rect x="460" y="50" width="195" height="255" rx="12" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="557.5" y="77" text-anchor="middle" font-size="14" font-weight="bold" fill="#164e63">3 · Technical spec</text>
+  <text x="557.5" y="104" text-anchor="middle" font-size="12" fill="#111827">Web app gọi clinic API lấy</text>
+  <text x="557.5" y="121" text-anchor="middle" font-size="12" fill="#111827">dữ liệu chờ, UI responsive,</text>
+  <text x="557.5" y="138" text-anchor="middle" font-size="12" fill="#111827">refresh mỗi 5 phút</text>
+  <text x="557.5" y="170" text-anchor="middle" font-size="12" font-weight="bold" fill="#0891b2">Triển khai được, nhưng</text>
+  <text x="557.5" y="187" text-anchor="middle" font-size="12" font-weight="bold" fill="#0891b2">còn chỗ trống:</text>
+  <text x="557.5" y="205" text-anchor="middle" font-size="12" fill="#111827">stack nào? xử lý lỗi ra sao?</text>
+  <text x="557.5" y="222" text-anchor="middle" font-size="12" fill="#111827">khi hệ thống ngừng thì sao?</text>
+  <line x1="478" y1="240" x2="637" y2="240" stroke="#0891b2" stroke-width="1" opacity="0.4"/>
+  <text x="557.5" y="265" text-anchor="middle" font-size="12" font-weight="bold" fill="#0891b2">Kỹ sư hay AI đọc xong</text>
+  <text x="557.5" y="283" text-anchor="middle" font-size="12" font-weight="bold" fill="#0891b2">đều bắt đầu build được</text>
+  <line x1="657" y1="175" x2="678" y2="175" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 4 AI instruction -->
+  <rect x="680" y="50" width="195" height="255" rx="12" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+  <text x="777.5" y="77" text-anchor="middle" font-size="14" font-weight="bold" fill="#14532d">4 · AI instruction</text>
+  <text x="777.5" y="104" text-anchor="middle" font-size="12" fill="#111827">Cụ thể, có ngữ cảnh, ràng</text>
+  <text x="777.5" y="121" text-anchor="middle" font-size="12" fill="#111827">buộc và edge case rõ ràng</text>
+  <text x="777.5" y="152" text-anchor="middle" font-size="12" font-weight="bold" fill="#16a34a">Gồm:</text>
+  <text x="777.5" y="170" text-anchor="middle" font-size="12" fill="#111827">stack đang dùng</text>
+  <text x="777.5" y="187" text-anchor="middle" font-size="12" fill="#111827">hình dạng dữ liệu</text>
+  <text x="777.5" y="204" text-anchor="middle" font-size="12" fill="#111827">xử lý khi không có dữ liệu</text>
+  <text x="777.5" y="221" text-anchor="middle" font-size="12" fill="#111827">test mà AI phải pass</text>
+  <line x1="698" y1="240" x2="857" y2="240" stroke="#16a34a" stroke-width="1" opacity="0.4"/>
+  <text x="777.5" y="265" text-anchor="middle" font-size="12" font-weight="bold" fill="#16a34a">Cho AI thứ nó có thể</text>
+  <text x="777.5" y="283" text-anchor="middle" font-size="12" font-weight="bold" fill="#16a34a">tự kiểm chứng</text>
+
+  <!-- Builder -->
+  <rect x="20" y="325" width="855" height="62" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+  <text x="447.5" y="351" text-anchor="middle" font-size="14" font-weight="bold" fill="#92400e">Builder là người phiên dịch ở mọi bước</text>
+  <text x="447.5" y="372" text-anchor="middle" font-size="12" fill="#111827">AI không nghe được điều người dùng không nói; prompt engineering chỉ là một mắt xích (bước 4)</text>
+</svg>
