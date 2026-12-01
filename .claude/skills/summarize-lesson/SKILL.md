@@ -25,7 +25,7 @@ Thiếu một trong hai tham số thì hỏi lại đúng phần thiếu rồi d
    - Trạng thái hoàn thành từng bài, nếu trang có hiển thị.
 5. Nếu trang yêu cầu đăng nhập, dừng lại và nhờ người dùng đăng nhập trong Chrome. Không tự nhập mật khẩu.
 6. Xác định thư mục chủ đề: tìm ở gốc repo thư mục có tên bắt đầu bằng `<số thứ tự>. `.
-   - Nếu có, dùng thư mục đó và xem `summary/` để biết bài nào đã có file tóm tắt.
+   - Nếu có, dùng thư mục đó và xem `summary/` để biết bài nào đã có file tóm tắt (so khớp theo tên bài, bỏ tiền tố số thứ tự `NN. ` ở đầu tên file).
    - Nếu chưa có, tên sẽ là `<số thứ tự>. <Tiêu đề lớn>`. Chưa tạo ở bước này.
 
 ## Bước 2 — Hỏi người dùng chọn bài
@@ -73,7 +73,9 @@ Nếu bài có file cho tải xuống (PDF...):
 
 ## Bước 6 — Viết file tóm tắt
 
-Đường dẫn: `<thư mục chủ đề>/summary/<Tên bài học>.md`, tên bài đúng như trên web (giữ chữ hoa, bỏ ký tự không hợp lệ). Nếu file đã tồn tại thì **không ghi đè**, hỏi người dùng ghi đè hay đổi tên.
+Đường dẫn: `<thư mục chủ đề>/summary/<NN>. <Tên bài học>.md`, trong đó `<NN>` là số thứ tự bài trên web (kể cả bài quiz), viết 2 chữ số (`01`, `02`... `10`) để thư mục xếp đúng thứ tự. Tên bài đúng như trên web (giữ chữ hoa, bỏ ký tự không hợp lệ). Ví dụ: `01. Welcome to AI Fluency for builders.md`. Nếu file đã tồn tại thì **không ghi đè**, hỏi người dùng ghi đè hay đổi tên.
+
+Hình minh họa (nếu có) lưu ở `<thư mục chủ đề>/summary/hinh-anh/` dưới dạng SVG, đặt tên `bai<n>-<mo-ta>.svg`, nhúng vào file tóm tắt bằng đường dẫn tương đối `hinh-anh/...`. Chỉ vẽ những gì bài đã nói, không thêm ý ngoài.
 
 Ngôn ngữ: tiếng Việt, giữ nguyên thuật ngữ và tên riêng tiếng Anh. Giọng văn và độ chi tiết theo mẫu `1. AI Capabilities and Limitations/document/Tom-tat-AI-Capabilities-Limitations.md`.
 

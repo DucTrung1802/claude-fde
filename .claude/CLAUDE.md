@@ -24,7 +24,7 @@ Dùng skill `/summarize-lesson <số thứ tự> <url>` (xem `.claude/skills/sum
 
 ## Quy tắc làm việc
 
-1. **Mỗi bài học nhỏ có đúng một file tóm tắt** trong `summary/`. Tên file trùng tên bài học trên web, ví dụ bài đầu tiên là `summary/Welcome to AI Fluency for builders.md`.
+1. **Mỗi bài học nhỏ có đúng một file tóm tắt** trong `summary/`. Tên file là `<NN>. <tên bài học trên web>.md`, với `<NN>` là số thứ tự bài (2 chữ số), ví dụ bài đầu tiên là `summary/01. Welcome to AI Fluency for builders.md`. Hình minh họa SVG để ở `summary/hinh-anh/`.
 2. **Xem hết toàn bộ nội dung của bài trước khi tóm tắt**: văn bản, chỉ dẫn, video, tài liệu đính kèm. Không tóm tắt khi mới xem một phần.
 3. **Tài liệu tải xuống**: nếu bài có tài liệu cho tải xuống, lưu vào `documents/`. Trước khi tải phải hỏi người dùng (nêu tên file, nguồn, dung lượng).
 4. **Làm tuần tự theo thứ tự bài học trên web**. Bài đầu tiên là "Welcome to AI Fluency for builders".
@@ -37,7 +37,11 @@ Chủ đề trước đã làm xong ở `1. AI Capabilities and Limitations/`. D
 ## Trạng thái
 
 - [x] Tạo thư mục `summary/` và `documents/` (mỗi thư mục có `.gitkeep` để git giữ lại khi còn trống).
-- [x] Xem bài học đầu tiên "Welcome to AI Fluency for builders" và tóm tắt vào `summary/Welcome to AI Fluency for builders.md`.
-- [ ] Các bài học còn lại.
+- [x] Bài 1 "Welcome to AI Fluency for builders" → `summary/01. Welcome to AI Fluency for builders.md`.
+- [x] Bài 2 "The 4D Framework" → `summary/02. The 4D Framework.md`.
+- [x] Bài 3 "AI capabilities & limitations" → `summary/03. AI capabilities & limitations.md`.
+- [x] Bài 4 "Delegation & the builder's toolkit" → `summary/04. Delegation & the builder's toolkit.md`.
+- [x] Bài 5 "Description & building great things" → `summary/05. Description & building great things.md`.
+- [ ] Bài 6-10: Discernment for code, Discernment for user experience, Stand behind what you build, Closure & looking forward, Course quiz.
 
 Cập nhật danh sách này sau mỗi bài hoàn thành.
