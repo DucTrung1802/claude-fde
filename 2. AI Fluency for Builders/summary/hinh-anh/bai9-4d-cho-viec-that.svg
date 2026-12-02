@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="Arial, Helvetica, sans-serif">
+  <rect width="900" height="300" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">Bài tập cuối: áp 4D vào một việc thật trong tuần này</text>
+
+  <rect x="20" y="55" width="202" height="160" rx="12" fill="#f0fdf4" stroke="#4d7c0f" stroke-width="2"/>
+  <text x="121" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#365314">Delegation</text>
+  <text x="121" y="116" text-anchor="middle" font-size="12" fill="#111827">Giai đoạn nào giao</text>
+  <text x="121" y="134" text-anchor="middle" font-size="12" fill="#111827">cho AI an toàn?</text>
+  <text x="121" y="162" text-anchor="middle" font-size="12" fill="#111827">Chỗ nào cần phán đoán</text>
+  <text x="121" y="180" text-anchor="middle" font-size="12" fill="#111827">của bạn?</text>
+
+  <rect x="239" y="55" width="202" height="160" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="340" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e3a8a">Description</text>
+  <text x="340" y="116" text-anchor="middle" font-size="12" fill="#111827">Viết đủ cả chuỗi:</text>
+  <text x="340" y="140" text-anchor="middle" font-size="12" fill="#111827">user need → requirement</text>
+  <text x="340" y="158" text-anchor="middle" font-size="12" fill="#111827">→ spec → AI instruction</text>
+  <text x="340" y="176" text-anchor="middle" font-size="12" fill="#111827">→ tests</text>
+
+  <rect x="458" y="55" width="202" height="160" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="559" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#9a3412">Discernment</text>
+  <text x="559" y="116" text-anchor="middle" font-size="12" fill="#111827">Đánh giá output qua</text>
+  <text x="559" y="134" text-anchor="middle" font-size="12" fill="#111827">cả năm lens</text>
+
+  <rect x="677" y="55" width="202" height="160" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="778" y="84" text-anchor="middle" font-size="15" font-weight="bold" fill="#5b21b6">Diligence</text>
+  <text x="778" y="116" text-anchor="middle" font-size="12" fill="#111827">Mình hiểu nó làm gì?</text>
+  <text x="778" y="140" text-anchor="middle" font-size="12" fill="#111827">Có feedback loop chưa?</text>
+  <text x="778" y="164" text-anchor="middle" font-size="12" fill="#111827">Có dám đứng sau nó?</text>
+
+  <rect x="20" y="235" width="859" height="48" rx="12" fill="#f9fafb" stroke="#6b7280"/>
+  <text x="450" y="264" text-anchor="middle" font-size="13" fill="#111827">4D là động, không phải trình tự: đi qua lại giữa chúng khi build mới là fluency trong thực hành.</text>
+</svg>

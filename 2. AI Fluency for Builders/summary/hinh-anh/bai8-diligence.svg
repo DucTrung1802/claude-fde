@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" font-family="Arial, Helvetica, sans-serif">
+  <rect width="900" height="350" fill="#ffffff"/>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">Diligence hằng ngày: ba thói quen và ba lưới an toàn</text>
+
+  <text x="20" y="65" font-size="13" font-weight="bold" fill="#374151">Ba thói quen (bắt kịp code bạn không tự viết)</text>
+
+  <rect x="20" y="78" width="276" height="105" rx="12" fill="#f0fdf4" stroke="#4d7c0f" stroke-width="2"/>
+  <text x="158" y="106" text-anchor="middle" font-size="15" font-weight="bold" fill="#365314">Verification</text>
+  <text x="158" y="134" text-anchor="middle" font-size="12" fill="#111827">Chủ động tìm edge case</text>
+  <text x="158" y="152" text-anchor="middle" font-size="12" fill="#111827">và giả định AI đã tự quyết</text>
+
+  <rect x="312" y="78" width="276" height="105" rx="12" fill="#ecfeff" stroke="#0e7490" stroke-width="2"/>
+  <text x="450" y="106" text-anchor="middle" font-size="15" font-weight="bold" fill="#164e63">Transparency</text>
+  <text x="450" y="134" text-anchor="middle" font-size="12" fill="#111827">Nói rõ phần nào do AI viết,</text>
+  <text x="450" y="152" text-anchor="middle" font-size="12" fill="#111827">để reviewer soát đúng chỗ</text>
+
+  <rect x="604" y="78" width="276" height="105" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="742" y="106" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e3a8a">Understanding</text>
+  <text x="742" y="134" text-anchor="middle" font-size="12" fill="#111827">Dành riêng một bước để hiểu</text>
+  <text x="742" y="152" text-anchor="middle" font-size="12" fill="#111827">code chạy thế nào (AI giúp được)</text>
+
+  <text x="20" y="223" font-size="13" font-weight="bold" fill="#374151">Lưới an toàn kỹ thuật (có từ trước AI, giờ càng cần)</text>
+
+  <rect x="20" y="236" width="276" height="80" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="158" y="264" text-anchor="middle" font-size="15" font-weight="bold" fill="#9a3412">Tests</text>
+  <text x="158" y="292" text-anchor="middle" font-size="12" fill="#111827">Giữ hành vi quan trọng khi iterate</text>
+
+  <rect x="312" y="236" width="276" height="80" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="450" y="264" text-anchor="middle" font-size="15" font-weight="bold" fill="#9a3412">Observability</text>
+  <text x="450" y="292" text-anchor="middle" font-size="12" fill="#111827">Logs, error tracking, dashboards</text>
+
+  <rect x="604" y="236" width="276" height="80" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="742" y="264" text-anchor="middle" font-size="15" font-weight="bold" fill="#9a3412">Feature flags</text>
+  <text x="742" y="292" text-anchor="middle" font-size="12" fill="#111827">Dùng khi vẫn có thứ lọt qua</text>
+
+  <text x="450" y="340" text-anchor="middle" font-size="12" fill="#111827">Có lưới an toàn thì mới đi nhanh một cách an toàn được.</text>
+</svg>
