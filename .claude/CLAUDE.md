@@ -20,7 +20,7 @@ Xem toàn bộ nội dung khoá học **AI Fluency for Builders** trên web, r�
 
 ## Cách chạy
 
-Dùng skill `/summarize-lesson <số thứ tự> <url>` (xem `.claude/skills/summarize-lesson/SKILL.md`), ví dụ `/summarize-lesson 2 https://anthropic-partners.skilljar.com/path/claude-fde/ai-fluency-for-builders/`. Skill sẽ khảo sát web, hỏi chọn bài, tạo thư mục rồi ghi file tóm tắt.
+Dùng skill `/summarize-lesson <url> [tuỳ chọn]` (xem `.claude/skills/summarize-lesson/SKILL.md`), ví dụ `/summarize-lesson https://anthropic-partners.skilljar.com/path/claude-fde/ai-fluency-for-builders/ --lessons next`. Link bài học thì làm đúng bài đó, link khoá học thì làm bài tiếp theo chưa có tóm tắt. Thêm `--dry-run` để xem trước sẽ làm gì.
 
 ## Quy tắc làm việc
 
@@ -42,6 +42,10 @@ Chủ đề trước đã làm xong ở `1. AI Capabilities and Limitations/`. D
 - [x] Bài 3 "AI capabilities & limitations" → `summary/03. AI capabilities & limitations.md`.
 - [x] Bài 4 "Delegation & the builder's toolkit" → `summary/04. Delegation & the builder's toolkit.md`.
 - [x] Bài 5 "Description & building great things" → `summary/05. Description & building great things.md`.
-- [ ] Bài 6-10: Discernment for code, Discernment for user experience, Stand behind what you build, Closure & looking forward, Course quiz.
+- [x] Bài 6 "Discernment for code" → `summary/06. Discernment for code.md`.
+- [x] Bài 7 "Discernment for user experience" → `summary/07. Discernment for user experience.md`.
+- [x] Bài 8 "Stand behind what you build" → `summary/08. Stand behind what you build.md`.
+- [x] Bài 9 "Closure & looking forward" → `summary/09. Closure & looking forward.md`.
+- Bài 10 "Course quiz": không tạo file tóm tắt (đã quyết định bỏ). Chủ đề này coi như xong.
 
 Cập nhật danh sách này sau mỗi bài hoàn thành.
