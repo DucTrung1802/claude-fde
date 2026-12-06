@@ -6,7 +6,7 @@ Ghi chú này được nạp tự động ở mỗi session mới. Nó mô tả 
 
 - **Thư mục chủ đề ở gốc repo phải đánh số thứ tự**: `<N>. <Tên khoá>`, ví dụ `1. AI Capabilities and Limitations`, `2. AI Fluency for Builders`, `3. Claude Platform - Model Foundations`. Chủ đề mới lấy số lớn nhất hiện có cộng 1. Không tạo thư mục chủ đề không có số.
 - **File tóm tắt của từng bài học phải đánh số thứ tự** theo thứ tự trên web: `summary/<NN>. <Tên bài>.md` (2 chữ số). Nếu một khoá chỉ là một gói SCORM duy nhất thì chia file theo từng phần trong mục lục của gói đó và vẫn đánh số liên tục.
-- Chủ đề đã làm: 1 (AI Capabilities and Limitations), 2 (AI Fluency for Builders, mô tả chi tiết bên dưới), 3 (Claude Platform - Model Foundations, 8 file `01`-`08`, bỏ Quiz), 4 (Choosing the right Claude model, 1 file `01`, nguồn là tutorial https://academy.claude.com/tutorials/choosing-a-claude-model-for-work chứ không phải Skilljar).
+- Chủ đề đã làm: 1 (AI Capabilities and Limitations), 2 (AI Fluency for Builders, mô tả chi tiết bên dưới), 3 (Claude Platform - Model Foundations, 8 file `01`-`08`, bỏ Quiz), 4 (Choosing the right Claude model, 1 file `01`, nguồn là tutorial https://academy.claude.com/tutorials/choosing-a-claude-model-for-work chứ không phải Skilljar), 5 (Claude Platform 101, 14 bài kể cả quiz, đang làm tuần tự: xong bài 01 "What is the Claude Platform", tên file bỏ dấu `?`).
 
 ## Mục tiêu
 
