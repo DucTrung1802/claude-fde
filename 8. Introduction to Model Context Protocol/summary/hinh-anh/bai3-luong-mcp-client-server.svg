@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 682" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3b3b3b"/></marker></defs>
+<rect width="960" height="682" fill="#fbf8f3"/>
+<text x="480" y="28" text-anchor="middle" font-size="18" font-weight="600" fill="#2b2b2b">Luồng một câu hỏi đi qua MCP client và MCP server</text>
+<text x="480" y="50" text-anchor="middle" font-size="12" fill="#666">Nét liền: yêu cầu · nét đứt: phản hồi</text>
+<rect x="18" y="66" width="104" height="30" rx="6" fill="#d97757" opacity="0.9"/>
+<text x="70" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">User</text>
+<line x1="70" y1="96" x2="70" y2="662" stroke="#bbb" stroke-dasharray="3 4"/>
+<rect x="178" y="66" width="104" height="30" rx="6" fill="#d97757" opacity="0.9"/>
+<text x="230" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Your server</text>
+<line x1="230" y1="96" x2="230" y2="662" stroke="#bbb" stroke-dasharray="3 4"/>
+<rect x="348" y="66" width="104" height="30" rx="6" fill="#d97757" opacity="0.9"/>
+<text x="400" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">MCP client</text>
+<line x1="400" y1="96" x2="400" y2="662" stroke="#bbb" stroke-dasharray="3 4"/>
+<rect x="518" y="66" width="104" height="30" rx="6" fill="#d97757" opacity="0.9"/>
+<text x="570" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">MCP server</text>
+<line x1="570" y1="96" x2="570" y2="662" stroke="#bbb" stroke-dasharray="3 4"/>
+<rect x="678" y="66" width="104" height="30" rx="6" fill="#d97757" opacity="0.9"/>
+<text x="730" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">GitHub</text>
+<line x1="730" y1="96" x2="730" y2="662" stroke="#bbb" stroke-dasharray="3 4"/>
+<rect x="838" y="66" width="104" height="30" rx="6" fill="#d97757" opacity="0.9"/>
+<text x="890" y="86" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">Claude</text>
+<line x1="890" y1="96" x2="890" y2="662" stroke="#bbb" stroke-dasharray="3 4"/>
+<line x1="70" y1="124" x2="230" y2="124" stroke="#3b3b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="17.0" y="107" width="266.0" height="15" fill="#fbf8f3"/>
+<text x="150.0" y="119" text-anchor="middle" font-size="12" fill="#2b2b2b">1. Query: "What repositories do I have?"</text>
+<line x1="230" y1="162" x2="400" y2="162" stroke="#3b3b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="239.6" y="145" width="150.8" height="15" fill="#fbf8f3"/>
+<text x="315.0" y="157" text-anchor="middle" font-size="12" fill="#2b2b2b">2. Cần danh sách tools</text>
+<line x1="400" y1="200" x2="570" y2="200" stroke="#3b3b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="419.2" y="183" width="131.60000000000002" height="15" fill="#fbf8f3"/>
+<text x="485.0" y="195" text-anchor="middle" font-size="12" fill="#2b2b2b">3. ListToolsRequest</text>
+<line x1="570" y1="238" x2="400" y2="238" stroke="#3b3b3b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="422.4" y="221" width="125.2" height="15" fill="#fbf8f3"/>
+<text x="485.0" y="233" text-anchor="middle" font-size="12" fill="#2b2b2b">4. ListToolsResult</text>
+<line x1="230" y1="276" x2="890" y2="276" stroke="#3b3b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="471.8" y="259" width="176.4" height="15" fill="#fbf8f3"/>
+<text x="560.0" y="271" text-anchor="middle" font-size="12" fill="#2b2b2b">5. Query + danh sách tools</text>
+<line x1="890" y1="314" x2="230" y2="314" stroke="#3b3b3b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="468.6" y="297" width="182.8" height="15" fill="#fbf8f3"/>
+<text x="560.0" y="309" text-anchor="middle" font-size="12" fill="#2b2b2b">6. tool_use (muốn gọi tool)</text>
+<line x1="230" y1="352" x2="400" y2="352" stroke="#3b3b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="198.0" y="335" width="234.0" height="15" fill="#fbf8f3"/>
+<text x="315.0" y="347" text-anchor="middle" font-size="12" fill="#2b2b2b">7. Chạy tool với tham số của Claude</text>
+<line x1="400" y1="390" x2="570" y2="390" stroke="#3b3b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="422.4" y="373" width="125.2" height="15" fill="#fbf8f3"/>
+<text x="485.0" y="385" text-anchor="middle" font-size="12" fill="#2b2b2b">8. CallToolRequest</text>
+<line x1="570" y1="428" x2="730" y2="428" stroke="#3b3b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="590.6" y="411" width="118.80000000000001" height="15" fill="#fbf8f3"/>
+<text x="650.0" y="423" text-anchor="middle" font-size="12" fill="#2b2b2b">9. Gọi GitHub API</text>
+<line x1="730" y1="466" x2="570" y2="466" stroke="#3b3b3b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="587.4" y="449" width="125.2" height="15" fill="#fbf8f3"/>
+<text x="650.0" y="461" text-anchor="middle" font-size="12" fill="#2b2b2b">10. Danh sách repo</text>
+<line x1="570" y1="504" x2="400" y2="504" stroke="#3b3b3b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="358.4" y="487" width="253.20000000000002" height="15" fill="#fbf8f3"/>
+<text x="485.0" y="499" text-anchor="middle" font-size="12" fill="#2b2b2b">11. CallToolResult (rồi trả về server)</text>
+<line x1="230" y1="542" x2="890" y2="542" stroke="#3b3b3b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="452.6" y="525" width="214.8" height="15" fill="#fbf8f3"/>
+<text x="560.0" y="537" text-anchor="middle" font-size="12" fill="#2b2b2b">12. tool_result (danh sách repo)</text>
+<line x1="890" y1="580" x2="230" y2="580" stroke="#3b3b3b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="491.0" y="563" width="138.0" height="15" fill="#fbf8f3"/>
+<text x="560.0" y="575" text-anchor="middle" font-size="12" fill="#2b2b2b">13. Câu trả lời cuối</text>
+<line x1="230" y1="618" x2="70" y2="618" stroke="#3b3b3b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="74.6" y="601" width="150.8" height="15" fill="#fbf8f3"/>
+<text x="150.0" y="613" text-anchor="middle" font-size="12" fill="#2b2b2b">14. Trả lời người dùng</text>
+</svg>

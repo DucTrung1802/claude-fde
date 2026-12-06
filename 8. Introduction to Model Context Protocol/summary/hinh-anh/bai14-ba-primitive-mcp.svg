@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="400" fill="#fbf8f3"/>
+<text x="450" y="34" text-anchor="middle" font-size="20" font-weight="600" fill="#2b2b2b">Ba primitive của MCP server: ai điều khiển, phục vụ ai</text>
+<g>
+<rect x="30" y="60" width="270" height="310" rx="12" fill="#fff" stroke="#d97757" stroke-width="2"/>
+<rect x="30" y="60" width="270" height="48" rx="12" fill="#d97757"/>
+<text x="165" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Tools</text>
+<text x="165" y="135" text-anchor="middle" font-size="15" font-weight="600" fill="#2b2b2b">Model-controlled</text>
+<text x="165" y="160" text-anchor="middle" font-size="13" fill="#444">Claude quyết định khi nào gọi</text>
+<text x="165" y="195" text-anchor="middle" font-size="13" font-weight="600" fill="#d97757">Phục vụ: model</text>
+<text x="165" y="230" text-anchor="middle" font-size="13" fill="#444">Dùng khi: cần cho Claude</text>
+<text x="165" y="250" text-anchor="middle" font-size="13" fill="#444">thêm khả năng mới</text>
+<text x="165" y="290" text-anchor="middle" font-size="12" fill="#666">Ví dụ: Claude tự chạy tool</text>
+<text x="165" y="308" text-anchor="middle" font-size="12" fill="#666">JavaScript để tính căn bậc hai</text>
+</g>
+<g>
+<rect x="315" y="60" width="270" height="310" rx="12" fill="#fff" stroke="#6a9bcc" stroke-width="2"/>
+<rect x="315" y="60" width="270" height="48" rx="12" fill="#6a9bcc"/>
+<text x="450" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Resources</text>
+<text x="450" y="135" text-anchor="middle" font-size="15" font-weight="600" fill="#2b2b2b">App-controlled</text>
+<text x="450" y="160" text-anchor="middle" font-size="13" fill="#444">Code ứng dụng quyết định khi nào lấy</text>
+<text x="450" y="195" text-anchor="middle" font-size="13" font-weight="600" fill="#6a9bcc">Phục vụ: ứng dụng</text>
+<text x="450" y="230" text-anchor="middle" font-size="13" fill="#444">Dùng khi: cần đưa dữ liệu vào app</text>
+<text x="450" y="250" text-anchor="middle" font-size="13" fill="#444">cho UI hoặc thêm context</text>
+<text x="450" y="290" text-anchor="middle" font-size="12" fill="#666">Ví dụ: "Add from Google Drive",</text>
+<text x="450" y="308" text-anchor="middle" font-size="12" fill="#666">autocomplete khi gõ @</text>
+</g>
+<g>
+<rect x="600" y="60" width="270" height="310" rx="12" fill="#fff" stroke="#788c5d" stroke-width="2"/>
+<rect x="600" y="60" width="270" height="48" rx="12" fill="#788c5d"/>
+<text x="735" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Prompts</text>
+<text x="735" y="135" text-anchor="middle" font-size="15" font-weight="600" fill="#2b2b2b">User-controlled</text>
+<text x="735" y="160" text-anchor="middle" font-size="13" fill="#444">Người dùng kích hoạt</text>
+<text x="735" y="195" text-anchor="middle" font-size="13" font-weight="600" fill="#788c5d">Phục vụ: người dùng</text>
+<text x="735" y="230" text-anchor="middle" font-size="13" fill="#444">Dùng khi: tạo workflow dựng sẵn</text>
+<text x="735" y="250" text-anchor="middle" font-size="13" fill="#444">người dùng chạy theo yêu cầu</text>
+<text x="735" y="290" text-anchor="middle" font-size="12" fill="#666">Ví dụ: nút workflow dưới ô chat,</text>
+<text x="735" y="308" text-anchor="middle" font-size="12" fill="#666">slash command /format</text>
+</g>
+</svg>
