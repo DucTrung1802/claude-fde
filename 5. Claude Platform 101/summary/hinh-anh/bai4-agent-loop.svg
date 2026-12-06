@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" fill="#faf8f3"/>
+  <text x="380" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Agent loop: Claude lặp cho đến khi stop reason khác tool_use</text>
+
+  <rect x="40" y="70" width="200" height="70" rx="10" fill="#e8e1d3" stroke="#8a7f68"/>
+  <text x="140" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">1. Gửi messages + tools</text>
+  <text x="140" y="120" text-anchor="middle" font-size="12" fill="#444">code của bạn → Claude</text>
+
+  <rect x="280" y="70" width="200" height="70" rx="10" fill="#d97757" stroke="#a9502f"/>
+  <text x="380" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">2. Claude phản hồi</text>
+  <text x="380" y="120" text-anchor="middle" font-size="12" fill="#fff">đáp án cuối, hoặc yêu cầu tool</text>
+
+  <rect x="520" y="70" width="200" height="70" rx="10" fill="#e8e1d3" stroke="#8a7f68"/>
+  <text x="620" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">3. Code chạy tool</text>
+  <text x="620" y="120" text-anchor="middle" font-size="12" fill="#444">stop_reason = tool_use</text>
+
+  <rect x="520" y="230" width="200" height="70" rx="10" fill="#e8e1d3" stroke="#8a7f68"/>
+  <text x="620" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">4. Gửi kết quả lại</text>
+  <text x="620" y="278" text-anchor="middle" font-size="12" fill="#444">tool_result vào messages</text>
+
+  <rect x="280" y="330" width="200" height="60" rx="10" fill="#dfe8d8" stroke="#6f8a5e"/>
+  <text x="380" y="356" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">Dừng vòng lặp</text>
+  <text x="380" y="376" text-anchor="middle" font-size="12" fill="#444">end_turn = xong; stop reason khác cũng dừng</text>
+
+  <path d="M240 105H278" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M480 105H518" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M620 140V228" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M520 265H140V142" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <text x="330" y="256" text-anchor="middle" font-size="12" fill="#555">lặp lại</text>
+  <path d="M380 140V328" stroke="#555" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#a)"/>
+  <text x="392" y="235" font-size="12" fill="#555">end_turn</text>
+
+  <text x="40" y="410" font-size="12" fill="#666">Bạn sở hữu vòng lặp và các tool. Claude sở hữu phần suy luận.</text>
+</svg>
