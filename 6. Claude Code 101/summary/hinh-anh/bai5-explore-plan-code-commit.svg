@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="800" height="300" fill="#faf8f3"/>
+  <text x="400" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Explore → Plan → Code → Commit</text>
+
+  <rect x="20" y="60" width="170" height="150" rx="10" fill="#e8e1d3" stroke="#8a7f68"/>
+  <text x="105" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">1. Explore</text>
+  <text x="105" y="112" text-anchor="middle" font-size="12" fill="#444">Plan mode (Shift+Tab)</text>
+  <text x="105" y="132" text-anchor="middle" font-size="12" fill="#444">đọc file, chạy shell,</text>
+  <text x="105" y="150" text-anchor="middle" font-size="12" fill="#444">không sửa file</text>
+  <text x="105" y="178" text-anchor="middle" font-size="12" fill="#444">cho Claude đủ context</text>
+
+  <rect x="220" y="60" width="170" height="150" rx="10" fill="#e8e1d3" stroke="#8a7f68"/>
+  <text x="305" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">2. Plan</text>
+  <text x="305" y="112" text-anchor="middle" font-size="12" fill="#444">xem lại kế hoạch,</text>
+  <text x="305" y="132" text-anchor="middle" font-size="12" fill="#444">yêu cầu sửa chỗ cần</text>
+  <text x="305" y="150" text-anchor="middle" font-size="12" fill="#444">chỗ tốt nhất để chỉnh</text>
+  <text x="305" y="178" text-anchor="middle" font-size="12" fill="#444">(chưa có code nào)</text>
+
+  <rect x="420" y="60" width="170" height="150" rx="10" fill="#d97757" stroke="#a9502f"/>
+  <text x="505" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">3. Code</text>
+  <text x="505" y="112" text-anchor="middle" font-size="12" fill="#fff">chấp nhận kế hoạch</text>
+  <text x="505" y="132" text-anchor="middle" font-size="12" fill="#fff">tiêu chí thành công,</text>
+  <text x="505" y="150" text-anchor="middle" font-size="12" fill="#fff">tool, test suite</text>
+  <text x="505" y="178" text-anchor="middle" font-size="12" fill="#fff">lặp qua lại với Claude</text>
+
+  <rect x="620" y="60" width="170" height="150" rx="10" fill="#dfe8d8" stroke="#6f8a5e"/>
+  <text x="705" y="88" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">4. Commit</text>
+  <text x="705" y="112" text-anchor="middle" font-size="12" fill="#444">tự test và hài lòng</text>
+  <text x="705" y="132" text-anchor="middle" font-size="12" fill="#444">subagent code reviewer</text>
+  <text x="705" y="150" text-anchor="middle" font-size="12" fill="#444">commit message theo</text>
+  <text x="705" y="168" text-anchor="middle" font-size="12" fill="#444">phong cách của bạn</text>
+
+  <path d="M190 135H218" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M390 135H418" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M590 135H618" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+
+  <text x="400" y="255" text-anchor="middle" font-size="13" fill="#444">Đừng nhảy thẳng vào viết code: càng bỏ qua Explore và Plan, càng phải sửa hướng nhiều về sau.</text>
+  <text x="400" y="278" text-anchor="middle" font-size="12" fill="#666">Rinse and repeat cho tính năng kế tiếp.</text>
+</svg>

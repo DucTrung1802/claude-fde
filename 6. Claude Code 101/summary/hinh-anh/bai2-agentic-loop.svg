@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="760" height="360" fill="#faf8f3"/>
+  <text x="380" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#222">Agentic loop của Claude Code</text>
+
+  <rect x="30" y="140" width="130" height="70" rx="10" fill="#e8e1d3" stroke="#8a7f68"/>
+  <text x="95" y="170" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">Prompt</text>
+  <text x="95" y="190" text-anchor="middle" font-size="12" fill="#444">của bạn</text>
+
+  <rect x="220" y="60" width="150" height="70" rx="10" fill="#d97757" stroke="#a9502f"/>
+  <text x="295" y="90" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">1. Gather context</text>
+  <text x="295" y="110" text-anchor="middle" font-size="12" fill="#fff">model trả text / tool call</text>
+
+  <rect x="440" y="60" width="150" height="70" rx="10" fill="#d97757" stroke="#a9502f"/>
+  <text x="515" y="90" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">2. Take action</text>
+  <text x="515" y="110" text-anchor="middle" font-size="12" fill="#fff">sửa file, chạy lệnh</text>
+
+  <rect x="330" y="190" width="160" height="70" rx="10" fill="#d97757" stroke="#a9502f"/>
+  <text x="410" y="220" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">3. Verify results</text>
+  <text x="410" y="240" text-anchor="middle" font-size="12" fill="#fff">đạt mục tiêu của prompt?</text>
+
+  <rect x="610" y="190" width="120" height="70" rx="10" fill="#dfe8d8" stroke="#6f8a5e"/>
+  <text x="670" y="220" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">Xong</text>
+  <text x="670" y="240" text-anchor="middle" font-size="12" fill="#444">chờ prompt tiếp</text>
+
+  <path d="M160 160L218 110" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M370 95H438" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M515 130L430 188" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M330 235H295V132" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <text x="250" y="260" text-anchor="middle" font-size="12" fill="#555">chưa đạt: lặp lại</text>
+  <path d="M490 225H608" stroke="#555" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <text x="550" y="215" text-anchor="middle" font-size="12" fill="#555">đạt</text>
+
+  <text x="380" y="320" text-anchor="middle" font-size="13" fill="#444">Ở bất kỳ điểm nào bạn đều có thể interrupt, steer hoặc thêm context.</text>
+</svg>
