@@ -2,6 +2,12 @@
 
 Ghi chú này được nạp tự động ở mỗi session mới. Nó mô tả công việc đang làm để không phải giải thích lại.
 
+## Quy ước chung cho mọi khoá học (áp dụng cho cả các chủ đề mới)
+
+- **Thư mục chủ đề ở gốc repo phải đánh số thứ tự**: `<N>. <Tên khoá>`, ví dụ `1. AI Capabilities and Limitations`, `2. AI Fluency for Builders`, `3. Claude Platform - Model Foundations`. Chủ đề mới lấy số lớn nhất hiện có cộng 1. Không tạo thư mục chủ đề không có số.
+- **File tóm tắt của từng bài học phải đánh số thứ tự** theo thứ tự trên web: `summary/<NN>. <Tên bài>.md` (2 chữ số). Nếu một khoá chỉ là một gói SCORM duy nhất thì chia file theo từng phần trong mục lục của gói đó và vẫn đánh số liên tục.
+- Chủ đề đã làm: 1 (AI Capabilities and Limitations), 2 (AI Fluency for Builders, mô tả chi tiết bên dưới), 3 (Claude Platform - Model Foundations, 8 file `01`-`08`, bỏ Quiz).
+
 ## Mục tiêu
 
 Xem toàn bộ nội dung khoá học **AI Fluency for Builders** trên web, rồi tóm tắt từng bài học nhỏ thành file Markdown trong repo.
