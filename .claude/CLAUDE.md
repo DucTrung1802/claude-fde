@@ -53,5 +53,6 @@ Chủ đề trước đã làm xong ở `1. AI Capabilities and Limitations/`. D
 - [x] Bài 8 "Stand behind what you build" → `summary/08. Stand behind what you build.md`.
 - [x] Bài 9 "Closure & looking forward" → `summary/09. Closure & looking forward.md`.
 - Bài 10 "Course quiz": không tạo file tóm tắt (đã quyết định bỏ). Chủ đề này coi như xong.
+- Ngày 2026-12-09 đã rà soát lại bài 01-09: chụp mọi slide video YouTube và trạng thái widget (`sb-*`: roadmap, toolkit, lens, UX Lab) thành 139 ảnh PNG `summary/hinh-anh/baiNN-*.png` rồi chèn vào từng file; các SVG cũ giữ lại, ghi chú là "sơ đồ tự vẽ". Bổ sung nội dung còn thiếu (số liệu biểu đồ bài 2, demo Woolf bài 3, demo Hearth bài 8...). Mẹo: Skilljar bị Dark Reader đổi màu, chặn bằng `<meta name="darkreader-lock">`; widget đổi trạng thái bằng `input.click()` qua JS.
 
 Cập nhật danh sách này sau mỗi bài hoàn thành.
