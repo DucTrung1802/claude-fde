@@ -1,11 +1,12 @@
 # Hướng dẫn gọi Claude API từ đầu (step by step)
 
-Hướng dẫn này đi từ lúc chưa có gì (chưa có tài khoản, chưa có API key, chưa cài Python) cho đến khi chạy được một đoạn code gửi message lên **Claude Platform** và nhận câu trả lời của Claude.
+Hướng dẫn này đi từ lúc chưa có gì (chưa có tài khoản, chưa có API key, chưa cài Python, chưa cài Visual Studio Code) cho đến khi chạy được một đoạn code gửi message `say 'hi'` lên **Claude Platform** và nhận câu trả lời của Claude. Toàn bộ phần làm trên máy (viết code, cài thư viện, chạy code) được làm trong **Visual Studio Code (VS Code)**.
 
-- **Nguồn:** tài liệu chính thức bắt đầu từ trang [API overview](https://platform.claude.com/docs/en/api/overview) và các trang liên quan (danh sách ở cuối bài), cộng với giao diện thật của Claude Console.
+- **Nguồn:** tài liệu chính thức bắt đầu từ trang [API overview](https://platform.claude.com/docs/en/api/overview) và các trang liên quan (danh sách ở cuối bài), cộng với giao diện thật của Claude Console và trang tải VS Code.
 - **Thời điểm:** tháng 12/2026. Giá, tên model và giao diện có thể thay đổi; khi có khác biệt, lấy tài liệu chính thức làm chuẩn.
-- **Máy dùng trong ví dụ:** Windows 10/11 với PowerShell. Lệnh cho macOS/Linux được ghi kèm ở những chỗ khác nhau.
-- **Ảnh chụp màn hình:** chụp trên một organization mới, chưa nạp tiền. Tên người dùng và tên organization đã được thay bằng tên mẫu "An", phần địa chỉ thanh toán đã làm mờ.
+- **Máy dùng trong ví dụ:** Windows 10/11, terminal là PowerShell nằm bên trong VS Code. Lệnh cho macOS/Linux được ghi kèm ở những chỗ khác nhau.
+- **Project mẫu:** thư mục [`claude-quickstart/`](claude-quickstart/) nằm cạnh file này chứa sẵn đúng các file mà hướng dẫn yêu cầu tạo (`quickstart.py`, `requirements.txt`, `body.json`...). Có thể tự gõ theo hướng dẫn, hoặc mở thẳng thư mục này trong VS Code.
+- **Ảnh chụp màn hình:** ảnh Claude Console chụp trên một organization mới, chưa nạp tiền; tên người dùng và tên organization đã được thay bằng tên mẫu "An", phần địa chỉ thanh toán đã làm mờ. Ảnh trang web VS Code và extension Python là ảnh chụp thật. Ảnh **giao diện bên trong VS Code** (trình cài đặt, Explorer, terminal...) là **ảnh minh họa vẽ lại**, có ghi rõ dưới mỗi ảnh.
 
 ---
 
@@ -18,23 +19,36 @@ Hướng dẫn này đi từ lúc chưa có gì (chưa có tài khoản, chưa c
 4. [Tạo API key](#bước-4-tạo-api-key)
 5. [Lưu API key vào biến môi trường](#bước-5-lưu-api-key-vào-biến-môi-trường)
 6. [Cài Python](#bước-6-cài-python)
-7. [Tạo project và cài Claude SDK](#bước-7-tạo-project-và-cài-claude-sdk)
-8. [Viết code và gọi Claude](#bước-8-viết-code-và-gọi-claude)
-9. [(Tuỳ chọn) Gọi bằng cURL không cần Python](#bước-9-tuỳ-chọn-gọi-bằng-curl-không-cần-python)
-10. [Kiểm tra chi phí](#bước-10-kiểm-tra-chi-phí)
-11. [Lỗi thường gặp](#bước-11-lỗi-thường-gặp)
-12. [(Tuỳ chọn) Đăng nhập bằng ant CLI thay cho API key](#bước-12-tuỳ-chọn-đăng-nhập-bằng-ant-cli-thay-cho-api-key)
-13. [Bước tiếp theo và tài liệu tham khảo](#bước-tiếp-theo-và-tài-liệu-tham-khảo)
+7. [Cài Visual Studio Code và extension Python](#bước-7-cài-visual-studio-code-và-extension-python)
+8. [Tạo project trong VS Code và cài Claude SDK](#bước-8-tạo-project-trong-vs-code-và-cài-claude-sdk)
+9. [Viết code và chạy trong VS Code](#bước-9-viết-code-và-chạy-trong-vs-code)
+10. [(Tuỳ chọn) Gọi bằng cURL trong terminal của VS Code](#bước-10-tuỳ-chọn-gọi-bằng-curl-trong-terminal-của-vs-code)
+11. [Kiểm tra chi phí](#bước-11-kiểm-tra-chi-phí)
+12. [Lỗi thường gặp](#bước-12-lỗi-thường-gặp)
+13. [(Tuỳ chọn) Đăng nhập bằng ant CLI thay cho API key](#bước-13-tuỳ-chọn-đăng-nhập-bằng-ant-cli-thay-cho-api-key)
+14. [Bước tiếp theo và tài liệu tham khảo](#bước-tiếp-theo-và-tài-liệu-tham-khảo)
 
 ---
 
 ## 0. Tổng quan
 
+### Người dùng Claude và code dùng Claude là hai đường khác nhau
+
+![Người dùng Claude qua claude.ai, còn máy/code dùng Claude qua Claude API quản lý tại platform.claude.com](hinh-anh/so-do-nguoi-dung-va-code.svg)
+
+*Hình 0.1: Bên trái là con người dùng Claude: vào claude.ai (web, app máy tính, app điện thoại) và chat trực tiếp, dùng theo gói (Free hoặc gói trả phí). Bên phải là máy hoặc code dùng Claude: phải gọi Claude API, mọi thứ (API key, credit, chi phí) quản lý tại https://platform.claude.com, trả phí theo token. Hai bên dùng cùng các Claude model nhưng là hai tài khoản và hai cách tính tiền riêng.*
+
+- **Bình thường**, khi bạn tự hỏi đáp, viết lách hay làm việc với Claude, bạn dùng **claude.ai**. Không cần API key, không cần code.
+- **Khi muốn máy hoặc code dùng Claude** (một ứng dụng, script, chatbot, agent chạy tự động), code không "đăng nhập claude.ai" được mà phải gọi **Claude API**. Muốn gọi API thì phải có tài khoản **Claude Console** tại **https://platform.claude.com** để tạo API key và nạp credit. Hướng dẫn này đi theo đường bên phải.
+- Đăng ký gói Pro trên claude.ai **không** cho bạn credit để gọi API. Chỉ gói Max, Ultra và Team có kèm credit API hằng tháng, và phải liên kết với một organization trên Console (xem [3.6](#36-cách-không-cần-thẻ-credit-kèm-gói-max-ultra-team)).
+
+### Claude API và những thứ cần có
+
 **Claude API** là một RESTful API đặt tại `https://api.anthropic.com`. Code của bạn gửi HTTP request lên đó để dùng các Claude model. Endpoint dùng trong hướng dẫn này là **Messages API** (`POST /v1/messages`): gửi một hoặc nhiều message, nhận lại câu trả lời.
 
 ![Lộ trình 6 bước từ con số 0 đến lần gọi API đầu tiên](hinh-anh/so-do-tong-quan.svg)
 
-*Hình 0.1: Ba bước đầu làm trên Claude Console (trình duyệt), ba bước sau làm trên máy tính của bạn.*
+*Hình 0.2: Ba bước đầu làm trên Claude Console (trình duyệt), ba bước sau làm trên máy tính của bạn, chủ yếu bên trong VS Code. (Sơ đồ tự vẽ; các ô gộp nhiều bước của bài: ô 5 ứng với Bước 6 đến 8, ô 6 ứng với Bước 9.)*
 
 Bạn cần đúng ba thứ:
 
@@ -46,8 +60,6 @@ Bạn cần đúng ba thứ:
 
 > **Chi phí:** Claude API **không có free tier**, không có bản dùng thử tự phục vụ, tài khoản mới **không được tặng credit**. Phải nạp ít nhất **$5 USD** (cộng thuế) trước khi gọi được API, trừ khi bạn đang trả tiền gói Claude Max, Ultra hoặc Team (xem [3.6](#36-cách-không-cần-thẻ-credit-kèm-gói-max-ultra-team)). Bù lại, một lần gọi thử chỉ tốn chưa tới 1 cent.
 
-> **Phân biệt:** **Claude Console** (platform.claude.com) dành cho developer, tính tiền theo lượng token dùng qua API. Nó khác với ứng dụng chat **claude.ai** (gói Free/Pro/Max...). Đăng ký gói Pro trên claude.ai **không** cho bạn credit để gọi API.
-
 ---
 
 ## Bước 1: Chuẩn bị
@@ -55,10 +67,10 @@ Bạn cần đúng ba thứ:
 1. **Quốc gia được hỗ trợ.** Claude API chỉ dùng được ở các quốc gia và vùng lãnh thổ trong danh sách [Supported regions](https://www.anthropic.com/legal/supported-regions). **Việt Nam có trong danh sách** (kiểm tra tháng 12/2026). Danh sách tính theo nơi bạn đang ở thực tế khi dùng.
 2. **Email hoặc tài khoản Google** để đăng ký.
 3. **Phương thức thanh toán quốc tế:** thẻ Visa/Mastercard thanh toán được trực tuyến bằng USD, hoặc Apple Pay / Google Pay (hộp thoại nạp tiền có cả ba lựa chọn).
-4. **Một trình soạn code.** Notepad có sẵn trong Windows là đủ; nếu muốn tiện hơn thì cài [Visual Studio Code](https://code.visualstudio.com/) (miễn phí).
-5. **Python**: hướng dẫn cài đặt chi tiết ở [Bước 6](#bước-6-cài-python), chưa cần cài lúc này.
+4. **Python**: hướng dẫn cài đặt chi tiết ở [Bước 6](#bước-6-cài-python), chưa cần cài lúc này.
+5. **Visual Studio Code** (miễn phí): trình soạn code dùng cho toàn bộ phần lập trình. Hướng dẫn cài từ đầu ở [Bước 7](#bước-7-cài-visual-studio-code-và-extension-python), chưa cần cài lúc này.
 
-**Mở PowerShell trên Windows:** bấm phím **Windows**, gõ `PowerShell`, chọn **Windows PowerShell**. Hoặc chuột phải nút Start, chọn **Terminal**. Mọi lệnh trong hướng dẫn được gõ vào cửa sổ này rồi bấm **Enter**.
+**Mở PowerShell trên Windows** (chỉ cần ở Bước 5 và Bước 6, trước khi có VS Code): bấm phím **Windows**, gõ `PowerShell`, chọn **Windows PowerShell**. Hoặc chuột phải nút Start, chọn **Terminal**. Lệnh được gõ vào cửa sổ này rồi bấm **Enter**. Từ Bước 8 trở đi, mọi lệnh được gõ trong **terminal bên trong VS Code** (cũng là PowerShell).
 
 ---
 
@@ -67,8 +79,6 @@ Bạn cần đúng ba thứ:
 1. Mở trình duyệt, vào **https://platform.claude.com**.
 2. Đăng ký (sign up) bằng email hoặc tài khoản Google, làm theo hướng dẫn xác minh email.
 3. Lần đầu đăng nhập, Console hỏi thêm một số thông tin về bạn và **organization** (tên, mục đích sử dụng). Dùng cá nhân thì cứ đặt theo tên mình; Console tự đặt tên organization cá nhân dạng "*Tên*'s Individual Org".
-
-   > **[Chưa có ảnh]** Trang đăng ký và màn hình điền thông tin lần đầu: cần chụp bằng một tài khoản chưa đăng ký, trong tab ẩn danh.
 
 4. Đăng nhập xong, bạn vào trang **Dashboard**:
 
@@ -280,9 +290,11 @@ Chạm spend limit tự đặt thì request trả về lỗi **400** `invalid_re
    *Hình 4.4: Danh sách **Expires**. **Never** được tô đỏ để cảnh báo.*
 
 4. Bấm **Create key**.
-5. **Copy key ngay và cất ở nơi an toàn.** Console **chỉ hiện đầy đủ key một lần duy nhất**. Mất key thì không xem lại được, chỉ có thể tạo key mới. Key có dạng `sk-ant-api03-...`.
+5. **Copy key ngay và cất ở nơi an toàn.** Console **chỉ hiện đầy đủ key một lần duy nhất**. Mất key thì không xem lại được, chỉ có thể tạo key mới. Key bắt đầu bằng `sk-ant-` (ví dụ `sk-ant-usr-...` như trong ảnh dưới, hoặc `sk-ant-api03-...`).
 
-   > **[Chưa có ảnh]** Màn hình hiện key vừa tạo: nếu chụp thì phải che toàn bộ key, hoặc xóa key đó ngay sau khi chụp.
+   ![API key sample](hinh-anh/api%20key.png)
+
+   *Hình 4.5: Hộp thoại **Save your API key** hiện key đầy đủ đúng một lần, kèm ngày hết hạn và nút **Copy key**. Trong ảnh, chuỗi key đã được che và tên người dùng đã thay bằng "An".*
 
 Không thấy nút **Create key** hoặc nút bị mờ: role của bạn không được tạo key, hoặc admin đã tắt việc tạo key. Hỏi admin của organization.
 
@@ -306,7 +318,9 @@ SDK và CLI chính thức tự đọc biến môi trường **`ANTHROPIC_API_KEY
 setx ANTHROPIC_API_KEY "sk-ant-api03-..."
 ```
 
-`setx` chỉ có tác dụng với **cửa sổ mở sau đó**. **Đóng PowerShell, mở cửa sổ mới** (nếu dùng VS Code thì tắt hẳn VS Code rồi mở lại), sau đó kiểm tra:
+`setx` chỉ có tác dụng với **cửa sổ mở sau đó**. **Đóng PowerShell, mở cửa sổ mới**, sau đó kiểm tra:
+
+> **Quan trọng với VS Code:** terminal và nút ▶ Run của VS Code lấy biến môi trường từ lúc **VS Code khởi động**. Nếu VS Code đang mở khi bạn chạy `setx`, phải **đóng hết mọi cửa sổ VS Code rồi mở lại**; chỉ mở terminal mới bên trong VS Code là chưa đủ. Nếu bạn cài VS Code sau bước này (Bước 7) thì không cần lo.
 
 ```powershell
 $env:ANTHROPIC_API_KEY.Substring(0, 12)
@@ -382,7 +396,7 @@ curl.exe --version
 
 ![Kiểm tra Python và curl trong PowerShell](hinh-anh/term-01-kiem-tra-cong-cu.svg)
 
-*Hình 6.2: Kết quả thật trên một máy Windows 11. Số phiên bản trên máy bạn có thể khác; chỉ cần là Python 3. `curl.exe` có sẵn trong Windows 10/11, dùng ở Bước 9.*
+*Hình 6.2: Kết quả thật trên một máy Windows 11. Số phiên bản trên máy bạn có thể khác; chỉ cần là Python 3. `curl.exe` có sẵn trong Windows 10/11, dùng ở Bước 10.*
 
 **Gặp sự cố:**
 
@@ -397,90 +411,200 @@ curl.exe --version
 
 ---
 
-## Bước 7: Tạo project và cài Claude SDK
+## Bước 7: Cài Visual Studio Code và extension Python
 
-### 7.1. Tạo thư mục project
+**Visual Studio Code (VS Code)** là trình soạn code miễn phí của Microsoft, chạy trên Windows, macOS và Linux. Trong hướng dẫn này, VS Code là nơi làm mọi việc trên máy: mở thư mục project, viết file `.py`, gõ lệnh trong terminal có sẵn bên trong VS Code, và bấm nút chạy code.
+
+> Đừng nhầm với **Visual Studio** (bộ công cụ lập trình lớn, tên gần giống, biểu tượng màu tím). Cần tải đúng **Visual Studio Code** (biểu tượng màu xanh dương).
+
+### 7.1. Tải VS Code
+
+1. Mở trình duyệt, vào **https://code.visualstudio.com/download** (trang chủ https://code.visualstudio.com cũng có nút tải).
+
+   ![Trang tải Visual Studio Code](hinh-anh/14-vscode-download.png)
+
+   *Hình 7.1: Trang **Download Visual Studio Code** (ảnh chụp tháng 12/2026). Trang tự chọn bản hợp với máy: với Windows là nút xanh **Download – x64 · User Installer**. Máy dùng chip ARM (ví dụ một số laptop Snapdragon) thì bấm **Arm64** ở dòng *Other builds*. Mục **All downloads** có thêm System Installer, bản .zip và yêu cầu hệ thống.*
+
+2. Trên Windows, bấm **Download (x64 · User Installer)**. File tải về có tên dạng `VSCodeUserSetup-x64-<phiên bản>.exe`, nằm trong thư mục **Downloads**.
+
+> **User Installer hay System Installer?** User Installer cài vào thư mục riêng của bạn (`%LocalAppData%\Programs\Microsoft VS Code`), **không cần quyền Administrator** và tự cập nhật thuận tiện hơn. Đây là bản Microsoft khuyến nghị cho máy cá nhân. System Installer cài cho mọi tài khoản trên máy và cần quyền admin. Người mới chọn User Installer.
+
+### 7.2. Chạy trình cài đặt trên Windows
+
+1. Mở file `VSCodeUserSetup-x64-....exe` vừa tải. Nếu Windows hỏi *Do you want to allow this app to make changes...*, bấm **Yes**.
+2. **License Agreement:** chọn **I accept the agreement** → **Next**.
+3. **Select Destination Location:** giữ đường dẫn mặc định → **Next**.
+4. **Select Start Menu Folder:** giữ mặc định → **Next**.
+5. **Select Additional Tasks:** đây là màn hình cần để ý nhất.
+
+   ![Màn hình Select Additional Tasks của trình cài VS Code](hinh-anh/vscode-01-cai-dat-additional-tasks.svg)
+
+   *Hình 7.2: **Ảnh minh họa vẽ lại.** Giữ nguyên dấu tích **Add to PATH** (mặc định đã tích) để dùng được lệnh `code` trong terminal. Nên tích thêm hai ô **Add "Open with Code" action...** để chuột phải vào thư mục là mở được bằng VS Code. **Create a desktop icon** tùy ý.*
+
+6. **Ready to Install:** bấm **Install**, chờ khoảng một phút.
+7. **Completing the Visual Studio Code Setup:** để nguyên dấu tích **Launch Visual Studio Code**, bấm **Finish**. VS Code mở ra.
+
+**macOS:** trên trang tải, bấm **Download (Universal · .dmg)**, mở file `.dmg` và kéo **Visual Studio Code** vào thư mục **Applications**. Muốn có lệnh `code` trong Terminal: mở VS Code, bấm **Cmd+Shift+P**, gõ `shell command`, chọn **Shell Command: Install 'code' command in PATH**.
+
+**Ubuntu/Debian:** tải bản **.deb**, rồi chạy `sudo apt install ./code_*.deb` trong thư mục chứa file vừa tải.
+
+### 7.3. Làm quen giao diện VS Code
+
+Lần đầu mở, VS Code hiện tab **Welcome** với vài bước làm quen (chọn giao diện sáng/tối...). Có thể làm theo hoặc đóng tab này. Nếu VS Code mời đăng nhập hoặc dùng khung chat AI ở bên phải, cứ đóng lại; hướng dẫn này không cần đến.
+
+> Hướng dẫn dùng **tên menu tiếng Anh**. Nếu VS Code gợi ý cài gói ngôn ngữ (*Language Pack*) theo ngôn ngữ của Windows, nên bỏ qua để tên menu khớp với hướng dẫn.
+
+Đây là cửa sổ VS Code bạn sẽ có ở cuối Bước 9, với các vùng cần biết:
+
+![Các vùng chính của cửa sổ VS Code](hinh-anh/vscode-02-giao-dien.svg)
+
+*Hình 7.3: **Ảnh minh họa vẽ lại**, giao diện tối mặc định. (1) Activity Bar, (2) Explorer, (3) Editor, (4) nút ▶ Run Python File, (5) Terminal, (6) Status Bar hiện bản Python đang dùng.*
+
+| Vùng / lệnh | Dùng để | Phím tắt (Windows) |
+|---|---|---|
+| **Activity Bar** (cột biểu tượng bên trái) | Chuyển giữa Explorer, Search, Source Control, Run and Debug, Extensions | |
+| **Explorer** | Xem cây thư mục, tạo file mới | Ctrl+Shift+E |
+| **Editor** | Viết code; tab có dấu ● là file chưa lưu | Ctrl+S để lưu |
+| **Terminal** (trong Panel phía dưới) | Gõ lệnh như PowerShell, đứng sẵn ở thư mục project | Ctrl+` (phím `` ` `` nằm dưới phím Esc) |
+| **Status Bar** (thanh xanh dưới cùng) | Xem và đổi bản Python (*interpreter*) mà project dùng | |
+| **Command Palette** | Gọi mọi lệnh của VS Code bằng cách gõ tên lệnh | Ctrl+Shift+P (hoặc F1) |
+
+> **Mẹo cho người mới:** bật **File › Auto Save** để VS Code tự lưu file, tránh trường hợp sửa code xong quên Ctrl+S rồi chạy bản cũ.
+
+### 7.4. Cài extension Python
+
+VS Code cần extension **Python** của Microsoft để hiểu và chạy code Python.
+
+1. Bấm biểu tượng **Extensions** (bốn ô vuông) ở Activity Bar, hoặc **Ctrl+Shift+X**.
+2. Gõ `python` vào ô tìm kiếm.
+3. Chọn mục **Python** có nhà phát hành **Microsoft** (dấu tích xanh) và bấm **Install**.
+
+   ![Cài extension Python trong Extensions view](hinh-anh/vscode-03-extensions-python.svg)
+
+   *Hình 7.4: **Ảnh minh họa vẽ lại** khung Extensions. Chỉ cần bấm Install ở mục **Python** đầu tiên; Pylance và Python Debugger được cài kèm tự động.*
+
+   ![Trang extension Python trên Visual Studio Marketplace](hinh-anh/15-vscode-extension-python-marketplace.png)
+
+   *Hình 7.5: Cùng extension đó trên trang web [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=ms-python.python) (ảnh chụp tháng 12/2026): **Python** của **Microsoft** (microsoft.com, dấu tích xanh), hơn 248 triệu lượt cài, miễn phí. Mô tả ghi rõ extension đi kèm IntelliSense (**Pylance**) và **Python Debugger**. ID của extension là `ms-python.python`.*
+
+4. Cài xong, nút **Install** đổi thành **Disable** / **Uninstall**. Extension Python tự cài thêm **Pylance** (gợi ý code, báo lỗi khi gõ) và **Python Debugger**; bản mới có thể kèm thêm **Python Environments** (quản lý môi trường ảo). Không cần cài riêng các mục này.
+
+**Kiểm tra lệnh `code`** (không bắt buộc): mở một cửa sổ PowerShell **mới** và gõ `code --version`. Hiện ra số phiên bản là PATH đã đúng.
+
+---
+
+## Bước 8: Tạo project trong VS Code và cài Claude SDK
+
+### 8.1. Tạo và mở thư mục project
+
+**Cách A: tự tạo từ đầu (nên làm để hiểu từng bước)**
+
+1. Trong File Explorer của Windows, tạo thư mục mới tên `claude-quickstart`, ví dụ ngay trong thư mục người dùng `C:\Users\<tên bạn>\` (ảnh minh họa dùng `C:\Users\An\claude-quickstart`).
+2. Trong VS Code chọn **File › Open Folder...**, chọn thư mục `claude-quickstart`, bấm **Select Folder**. Hoặc chuột phải thư mục trong File Explorer, chọn **Open with Code** (nếu đã tích ô này ở Hình 7.2; trên Windows 11 có thể phải bấm **Show more options** trước).
+3. VS Code hỏi **Do you trust the authors of the files in this folder?** Đây là thư mục bạn tự tạo nên bấm **Yes, I trust the authors**. Nếu chọn không tin, VS Code mở ở **Restricted Mode** và không cho chạy code.
+
+**Cách B: mở project mẫu có sẵn**
+
+Chọn **File › Open Folder...** và chọn thư mục [`claude-quickstart/`](claude-quickstart/) nằm cạnh file hướng dẫn này. Các file ở 8.2 và 9.1 đã có sẵn, chỉ cần đọc lại nội dung rồi làm tiếp từ 8.3. Khi mở, VS Code có thể gợi ý cài extension Python (do file `.vscode/extensions.json`); nếu đã cài ở 7.4 thì bỏ qua thông báo.
+
+### 8.2. Tạo file requirements.txt
+
+1. Ở Explorer, rê chuột lên dòng tên thư mục **CLAUDE-QUICKSTART**, bấm biểu tượng **New File...** (tờ giấy có dấu +).
+2. Gõ tên `requirements.txt`, bấm **Enter**. File mở ra trong Editor.
+3. Gõ đúng một dòng rồi **Ctrl+S**:
+
+   ```text
+   anthropic
+   ```
+
+File này liệt kê các thư viện project cần. `anthropic` là **Claude SDK cho Python**, thư viện chính thức để gọi Claude API.
+
+### 8.3. Mở terminal trong VS Code
+
+Chọn **Terminal › New Terminal** (hoặc **Ctrl+`**). Panel terminal mở ở phía dưới cửa sổ; trên Windows đây là **PowerShell**, đứng sẵn ở thư mục project (dấu nhắc kết thúc bằng `\claude-quickstart>`). Kiểm tra VS Code thấy Python:
 
 ```powershell
-mkdir claude-quickstart
-cd claude-quickstart
+python --version
 ```
 
-### 7.2. Tạo môi trường ảo (virtual environment)
+Hiện `Python 3.x.y` là được. Nếu báo *not recognized*, xem lại phần **Gặp sự cố** ở 6.2 rồi **đóng hẳn VS Code, mở lại**.
 
-Môi trường ảo là một bản Python riêng cho project, giúp thư viện của project này không lẫn với project khác.
+### 8.4. Tạo môi trường ảo và cài SDK
+
+**Môi trường ảo** (virtual environment, thư mục `.venv`) là một bản Python riêng cho project, giúp thư viện của project này không lẫn với project khác. Gõ lần lượt từng lệnh vào terminal của VS Code:
 
 ```powershell
 python -m venv .venv
-```
-
-Lệnh này tạo thư mục `.venv` trong project. Tiếp theo **kích hoạt** môi trường ảo:
-
-```powershell
 .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python -c "import anthropic; print(anthropic.__version__)"
 ```
 
-Kích hoạt thành công thì đầu dòng lệnh có thêm chữ **`(.venv)`**. Mỗi lần mở cửa sổ PowerShell mới để làm việc với project, phải `cd` vào thư mục project và kích hoạt lại.
+- Lệnh 1 tạo thư mục `.venv` (hiện ngay trong Explorer). VS Code có thể hỏi *We noticed a new environment has been created. Do you want to select it for the workspace folder?*: bấm **Yes**.
+- Lệnh 2 **kích hoạt** môi trường ảo: đầu dòng lệnh có thêm chữ **`(.venv)`**.
+- Lệnh 3 cài mọi thư viện trong `requirements.txt`, tức Claude SDK và các gói nó cần.
+- Lệnh 4 in số phiên bản SDK để xác nhận đã cài được.
+
+![Tạo môi trường ảo và cài SDK trong terminal của VS Code](hinh-anh/vscode-05-terminal-venv-pip.svg)
+
+*Hình 8.1: **Ảnh minh họa vẽ lại** khung terminal của VS Code. Danh sách gói và phiên bản `2.18.0` lấy từ một lần cài thật (Hình 8.2).*
+
+![Kết quả thật khi tạo môi trường ảo và cài SDK](hinh-anh/term-03-venv-pip.svg)
+
+*Hình 8.2: Kết quả thật của cùng các lệnh, chạy trong cửa sổ PowerShell riêng (lúc đó cài bằng `pip install anthropic`, tương đương `pip install -r requirements.txt`). `pip` báo `Successfully installed ... anthropic-2.18.0 ...` (phiên bản mới nhất tháng 12/2026). Dòng thông báo có pip bản mới (nếu có) không ảnh hưởng gì.*
 
 Nếu lệnh kích hoạt báo lỗi *running scripts is disabled on this system* (Windows mặc định chặn chạy script PowerShell), có hai cách:
 
-- **Không đổi thiết lập:** bỏ qua bước kích hoạt, gọi thẳng Python trong venv cho mọi lệnh: `.venv\Scripts\python.exe -m pip install anthropic` và `.venv\Scripts\python.exe quickstart.py`.
+- **Không đổi thiết lập:** bỏ qua lệnh kích hoạt, gọi thẳng Python trong venv: `.venv\Scripts\python.exe -m pip install -r requirements.txt`. Sau đó chọn interpreter ở 8.5 là đủ, vì nút ▶ của VS Code tự dùng đúng Python trong `.venv`.
 - **Cho phép chạy script cho riêng user của bạn** (đổi thiết lập bảo mật của PowerShell, tự cân nhắc): `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, rồi chạy lại lệnh kích hoạt.
 
-macOS / Linux:
+macOS / Linux (terminal của VS Code là zsh hoặc bash):
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-### 7.3. Cài Claude SDK cho Python
+> **Cách khác không cần gõ lệnh:** **Ctrl+Shift+P › Python: Create Environment › Venv**, chọn bản Python, rồi tích `requirements.txt` khi được hỏi. VS Code tự tạo `.venv`, cài thư viện và chọn interpreter. Các màn hình của lệnh này thay đổi theo phiên bản extension, nên hướng dẫn chính dùng lệnh terminal ở trên cho chắc chắn.
 
-```powershell
-pip install anthropic
-```
+### 8.5. Chọn Python của project (interpreter)
 
-Kiểm tra SDK đã cài được:
+VS Code cần biết dùng bản Python nào để chạy code và để Pylance tìm thấy thư viện `anthropic`. Phải chọn bản nằm trong `.venv`:
 
-```powershell
-python -c "import anthropic; print(anthropic.__version__)"
-```
+1. Bấm **Ctrl+Shift+P**, gõ `select interpreter`, chọn **Python: Select Interpreter**.
+2. Chọn dòng có **`('.venv': venv)`**, đường dẫn kết thúc bằng `.venv\Scripts\python.exe` (thường có nhãn *Recommended*).
 
-![Tạo môi trường ảo và cài SDK anthropic](hinh-anh/term-03-venv-pip.svg)
+![Chọn Python interpreter trong .venv](hinh-anh/vscode-04-select-interpreter.svg)
 
-*Hình 7.1: Kết quả thật: `pip` báo `Successfully installed ... anthropic-2.18.0 ...` và lệnh kiểm tra in ra `2.18.0` (phiên bản mới nhất tháng 12/2026). Dòng thông báo có pip bản mới (nếu có) không ảnh hưởng gì.*
+*Hình 8.3: **Ảnh minh họa vẽ lại** danh sách interpreter. Không chọn các dòng **Global**: Python chung của máy không có thư viện `anthropic`.*
+
+3. Kiểm tra **Status Bar** góc dưới bên phải (vùng 6 ở Hình 7.3) có hiện `(.venv)` khi đang mở một file `.py`. Có thể bấm vào đó để đổi interpreter bất cứ lúc nào.
+
+Từ giờ, mỗi lần mở terminal mới trong project, VS Code tự kích hoạt `.venv`. Nếu đầu dòng không có `(.venv)`, chạy lại `.venv\Scripts\Activate.ps1`.
 
 ---
 
-## Bước 8: Viết code và gọi Claude
+## Bước 9: Viết code và chạy trong VS Code
 
-### 8.1. Tạo file code
+### 9.1. Tạo file quickstart.py
 
-Trong thư mục `claude-quickstart`, tạo file `quickstart.py`:
-
-- Dùng Notepad: gõ `notepad quickstart.py` trong PowerShell, chọn **Yes** khi được hỏi tạo file mới.
-- Dùng VS Code: gõ `code .` để mở cả thư mục, rồi tạo file mới tên `quickstart.py`.
-
-Dán nội dung sau rồi **lưu** (Ctrl+S):
+1. Ở Explorer, bấm **New File...**, đặt tên `quickstart.py`, bấm **Enter**.
+2. Dán nội dung sau rồi **Ctrl+S** (giống hệt file [`claude-quickstart/quickstart.py`](claude-quickstart/quickstart.py) của project mẫu):
 
 ```python
 import anthropic
 
-# SDK tự đọc API key từ biến môi trường ANTHROPIC_API_KEY
+# SDK tự đọc API key từ biến môi trường ANTHROPIC_API_KEY (không ghi key vào code)
 client = anthropic.Anthropic()
 
 message = client.messages.create(
-    model="claude-opus-5-5",   # đổi thành "claude-haiku-5-5" nếu muốn rẻ hơn
-    max_tokens=1000,
-    messages=[
-        {
-            "role": "user",
-            "content": "Xin chào Claude, hãy giới thiệu ngắn về bản thân bằng tiếng Việt.",
-        }
-    ],
+    model="claude-opus-5-5",  # đổi thành "claude-haiku-5-5" nếu muốn rẻ hơn
+    max_tokens=1024,
+    messages=[{"role": "user", "content": "say 'hi'"}],
 )
 
-# In phần chữ trong câu trả lời
+# In phần chữ trong câu trả lời (bỏ qua các block khác, ví dụ block "thinking")
 for block in message.content:
     if block.type == "text":
         print(block.text)
@@ -491,44 +615,54 @@ print("Input tokens :", message.usage.input_tokens)
 print("Output tokens:", message.usage.output_tokens)
 ```
 
-### 8.2. Hiểu đoạn code và request gửi đi
+Nếu dòng `import anthropic` bị **gạch chân vàng** kèm thông báo *Import "anthropic" could not be resolved*, VS Code đang dùng sai Python: làm lại 8.5.
+
+### 9.2. Hiểu đoạn code và request gửi đi
 
 ![Cấu trúc request và response của Messages API](hinh-anh/so-do-request-response.svg)
 
-*Hình 8.1: Request gồm header (xác thực, phiên bản API, kiểu dữ liệu) và body JSON; response trả về câu trả lời và số token đã dùng.*
+*Hình 9.1: Request gồm header (xác thực, phiên bản API, kiểu dữ liệu) và body JSON; response trả về câu trả lời và số token đã dùng. (Sơ đồ tự vẽ.)*
 
 - `anthropic.Anthropic()` tạo **client**. Không truyền key vào code; SDK tự lấy từ `ANTHROPIC_API_KEY` và tự gửi các header `x-api-key`, `anthropic-version`, `content-type`.
 - `client.messages.create(...)` gọi **Messages API** (`POST /v1/messages`) với ba tham số bắt buộc:
   - `model`: model ID muốn dùng.
-  - `max_tokens`: số token output tối đa Claude được viết.
-  - `messages`: danh sách message, mỗi message có `role` (`user` hoặc `assistant`) và `content`.
+  - `max_tokens`: số token output tối đa Claude được viết (tính cả phần Claude suy nghĩ trước khi trả lời). Chỉ token thật sự dùng mới bị tính tiền.
+  - `messages`: danh sách message, mỗi message có `role` (`user` hoặc `assistant`) và `content`. Ở đây chỉ có một message của user: `say 'hi'`.
 - Response (`message`) có:
-  - `content`: danh sách **content block**; câu trả lời chữ nằm trong block `type == "text"`.
+  - `content`: danh sách **content block**; câu trả lời chữ nằm trong block `type == "text"`. Claude Opus 5.5 luôn suy nghĩ trước khi trả lời nên `content` có thể có thêm block `thinking` (mặc định để trống), vì vậy code lọc theo `type` thay vì lấy thẳng phần tử đầu tiên.
   - `stop_reason`: `end_turn` là Claude trả lời xong tự nhiên; `max_tokens` là bị cắt vì chạm giới hạn.
   - `usage`: số token input/output thật, là căn cứ tính tiền.
 
-### 8.3. Chạy code
+### 9.3. Chạy code bằng nút ▶
 
-Đảm bảo đang ở thư mục `claude-quickstart` và đã kích hoạt `(.venv)`, rồi chạy:
+Kiểm tra nhanh trước khi chạy:
 
-```powershell
-python quickstart.py
-```
+- Organization đã có credit (Bước 3).
+- Đã đặt `ANTHROPIC_API_KEY` và **đã đóng hẳn rồi mở lại VS Code** sau khi chạy `setx` (Bước 5).
+- Status Bar hiện Python trong `.venv` (8.5).
 
-![Minh họa kết quả chạy quickstart.py](hinh-anh/term-04-ket-qua-quickstart.svg)
+Rồi chạy:
 
-*Hình 8.2: **Ảnh minh họa**: Claude trả lời bằng tiếng Việt, sau đó là số token. Nội dung câu trả lời và số token mỗi lần mỗi khác.*
+1. Mở `quickstart.py` trong Editor.
+2. Bấm nút **▶ Run Python File** ở góc trên bên phải Editor. (Cách khác: chuột phải trong Editor › **Run Python › Run Python File in Terminal**, hoặc gõ `python quickstart.py` trong terminal đã có `(.venv)`.)
+3. VS Code mở terminal và chạy `...\.venv\Scripts\python.exe ...\quickstart.py`. Sau vài giây, câu trả lời của Claude hiện ra, tiếp theo là số token.
 
-**Đến đây bạn đã gọi thành công Claude API từ code của mình.**
+![Chạy quickstart.py bằng nút Run Python File](hinh-anh/vscode-06-chay-quickstart.svg)
 
-### 8.4. Mở rộng: system prompt và hội thoại nhiều lượt
+*Hình 9.2: **Ảnh minh họa** (hướng dẫn này không chạy thật đoạn code): Claude trả lời kiểu "Hi!", sau đó là số token. Nội dung câu trả lời và số token mỗi lần mỗi khác.*
 
-Messages API là **stateless**: server không nhớ lượt trước, nên muốn hội thoại nhiều lượt thì gửi lại toàn bộ lịch sử trong `messages`, xen kẽ `user` và `assistant`. Tham số `system` đặt vai trò hoặc chỉ dẫn chung cho Claude:
+Mỗi lần bấm ▶ là một request thật lên Claude API và bị trừ credit (dưới 1 cent với `claude-opus-5-5`, xem 3.1). Không cần dùng **F5** / **Run and Debug**; nút ▶ là đủ.
+
+**Đến đây bạn đã gọi thành công Claude API từ VS Code.**
+
+### 9.4. Mở rộng: system prompt và hội thoại nhiều lượt
+
+Messages API là **stateless**: server không nhớ lượt trước, nên muốn hội thoại nhiều lượt thì gửi lại toàn bộ lịch sử trong `messages`, xen kẽ `user` và `assistant`. Tham số `system` đặt vai trò hoặc chỉ dẫn chung cho Claude. Thử sửa `quickstart.py` như sau rồi bấm ▶:
 
 ```python
 message = client.messages.create(
     model="claude-opus-5-5",
-    max_tokens=1000,
+    max_tokens=1024,
     system="Bạn là trợ lý trả lời ngắn gọn bằng tiếng Việt.",
     messages=[
         {"role": "user", "content": "Thủ đô của Pháp là gì?"},
@@ -536,14 +670,16 @@ message = client.messages.create(
         {"role": "user", "content": "Dân số khoảng bao nhiêu?"},
     ],
 )
-print(message.content[0].text)
+for block in message.content:
+    if block.type == "text":
+        print(block.text)
 ```
 
 ---
 
-## Bước 9 (tuỳ chọn): Gọi bằng cURL không cần Python
+## Bước 10 (tuỳ chọn): Gọi bằng cURL trong terminal của VS Code
 
-Dùng khi muốn kiểm tra nhanh key và credit mà chưa cần cài Python, hoặc khi muốn nhìn rõ request HTTP thô. Request tới Messages API cần các header:
+Dùng khi muốn kiểm tra nhanh key và credit mà không qua Python, hoặc khi muốn nhìn rõ request HTTP thô. Request tới Messages API cần các header:
 
 | Header | Giá trị | Ý nghĩa |
 |---|---|---|
@@ -551,23 +687,21 @@ Dùng khi muốn kiểm tra nhanh key và credit mà chưa cần cài Python, ho
 | `anthropic-version` | `2026-10-21` | Phiên bản API |
 | `content-type` | `application/json` | Body là JSON |
 
-### Trên Windows PowerShell
-
 PowerShell xử lý dấu nháy trong JSON khác với bash, nên cách ổn định nhất là để body trong file riêng.
 
-1. Trong thư mục `claude-quickstart`, tạo file `body.json` (`notepad body.json`) với nội dung:
+1. Trong VS Code, tạo file `body.json` ở thư mục project (Explorer › **New File...**; project mẫu đã có sẵn file này) với nội dung:
 
    ```json
    {
      "model": "claude-opus-5-5",
-     "max_tokens": 1000,
+     "max_tokens": 1024,
      "messages": [
-       { "role": "user", "content": "Xin chào Claude, hãy giới thiệu ngắn về bản thân bằng tiếng Việt." }
+       { "role": "user", "content": "say 'hi'" }
      ]
    }
    ```
 
-2. Gửi request. Phải gõ **`curl.exe`**, vì trong Windows PowerShell 5.1 chữ `curl` là tên gọi tắt của một lệnh khác (`Invoke-WebRequest`):
+2. Trong terminal của VS Code (Windows PowerShell), gửi request. Phải gõ **`curl.exe`**, vì trong Windows PowerShell 5.1 chữ `curl` là tên gọi tắt của một lệnh khác (`Invoke-WebRequest`):
 
    ```powershell
    curl.exe https://api.anthropic.com/v1/messages `
@@ -577,29 +711,23 @@ PowerShell xử lý dấu nháy trong JSON khác với bash, nên cách ổn đ�
      --data-binary "@body.json"
    ```
 
-   Dấu `` ` `` ở cuối dòng là ký tự xuống dòng của PowerShell. `--data-binary` gửi nguyên file, giữ đúng tiếng Việt có dấu (file phải lưu dạng UTF-8, Notepad bản mới mặc định như vậy).
+   Dấu `` ` `` ở cuối dòng là ký tự xuống dòng của PowerShell. `--data-binary` gửi nguyên file (VS Code mặc định lưu file dạng UTF-8).
 
-### Trên macOS / Linux / Git Bash
+   macOS / Linux / Git Bash:
 
-```bash
-curl https://api.anthropic.com/v1/messages \
-  -H "content-type: application/json" \
-  -H "x-api-key: $ANTHROPIC_API_KEY" \
-  -H "anthropic-version: 2026-10-21" \
-  -d '{
-    "model": "claude-opus-5-5",
-    "max_tokens": 1000,
-    "messages": [
-      {"role": "user", "content": "Xin chào Claude, hãy giới thiệu ngắn về bản thân bằng tiếng Việt."}
-    ]
-  }'
-```
+   ```bash
+   curl https://api.anthropic.com/v1/messages \
+     -H "content-type: application/json" \
+     -H "x-api-key: $ANTHROPIC_API_KEY" \
+     -H "anthropic-version: 2026-10-21" \
+     --data-binary @body.json
+   ```
 
-Thành công thì API trả về JSON đúng cấu trúc ở Hình 8.1 (có `content`, `stop_reason`, `usage`).
+Thành công thì API trả về JSON đúng cấu trúc ở Hình 9.1 (có `content`, `stop_reason`, `usage`).
 
 ---
 
-## Bước 10: Kiểm tra chi phí
+## Bước 11: Kiểm tra chi phí
 
 | Trang (Spending & usage) | Xem gì |
 |---|---|
@@ -610,17 +738,17 @@ Thành công thì API trả về JSON đúng cấu trúc ở Hình 8.1 (có `con
 
 ![Trang Cost](hinh-anh/13-cost.jpg)
 
-*Hình 10.1: Trang Cost: tổng chi phí (Total cost) và chi phí theo loại (token, web search, code execution, session runtime), lọc theo Workspace / API key / Model. Dữ liệu mới có thể mất vài giờ mới hiện ("Recent usage can take a few hours to appear here").*
+*Hình 11.1: Trang Cost: tổng chi phí (Total cost) và chi phí theo loại (token, web search, code execution, session runtime), lọc theo Workspace / API key / Model. Dữ liệu mới có thể mất vài giờ mới hiện ("Recent usage can take a few hours to appear here").*
 
 Sau vài lần gọi thử, số dư chỉ giảm vài cent hoặc ít hơn. Nếu thấy chi phí tăng bất thường, kiểm tra xem key có bị lộ không (Bước 4).
 
 ---
 
-## Bước 11: Lỗi thường gặp
+## Bước 12: Lỗi thường gặp
 
 | Triệu chứng | Nguyên nhân thường gặp | Cách xử lý |
 |---|---|---|
-| `TypeError: "Could not resolve authentication method..."` | Python không thấy `ANTHROPIC_API_KEY` (chưa đặt, hoặc dùng `setx` nhưng chưa mở cửa sổ mới) | Mở cửa sổ mới, kiểm tra bằng lệnh ở Bước 5 |
+| `TypeError: "Could not resolve authentication method..."` | Python không thấy `ANTHROPIC_API_KEY`: chưa đặt, hoặc đã `setx` nhưng VS Code đã mở từ trước đó | **Đóng hết mọi cửa sổ VS Code rồi mở lại**, kiểm tra bằng lệnh ở Bước 5 trong terminal của VS Code |
 | `401` `authentication_error`, `invalid x-api-key` | Key sai, copy thiếu ký tự, key đã bị xóa hoặc hết hạn | Kiểm tra lại biến môi trường; tạo key mới nếu cần |
 | `Your credit balance is too low to access the Anthropic API` | Chưa nạp hoặc đã hết credit | Nạp credit (Bước 3) |
 | `400` `invalid_request_error`, `You have reached your specified API usage limits` | Chạm spend limit tự đặt | Tăng hoặc bỏ spend limit (3.7) |
@@ -628,22 +756,27 @@ Sau vài lần gọi thử, số dư chỉ giảm vài cent hoặc ít hơn. N�
 | `429`, `error_code` = `enforced_spend_limit_reached` | Chạm trần chi tiêu tháng của tier | Chờ sang tháng (00:00 UTC ngày 1) hoặc xin nâng tier |
 | `404` `not_found_error` | Sai model ID | Kiểm tra model ID ở trang Models overview |
 | `413` `request_too_large` | Request vượt 128 MB (Messages API) | Giảm dữ liệu gửi lên |
-| `ModuleNotFoundError: No module named 'anthropic'` | Chưa cài SDK, hoặc quên kích hoạt `.venv` | Kích hoạt `.venv` rồi `pip install anthropic` |
+| `ModuleNotFoundError: No module named 'anthropic'` | Chưa cài SDK, hoặc VS Code đang chạy bằng Python chung thay vì Python trong `.venv` | Chọn lại interpreter `.venv` (8.5); nếu vẫn lỗi thì kích hoạt `.venv` rồi `pip install -r requirements.txt` (8.4) |
+| `import anthropic` bị gạch chân vàng, *Import "anthropic" could not be resolved* | Pylance đang nhìn vào Python chung, chưa chọn `.venv` | **Python: Select Interpreter** › `('.venv': venv)` (8.5) |
+| Không thấy nút ▶ Run Python File | Chưa cài extension Python, hoặc file đang mở không phải `.py` | Cài extension (7.4), mở `quickstart.py` |
+| Thanh trên cùng ghi **Restricted Mode**, không chạy được code | Đã chọn không tin thư mục khi mở | Bấm chữ *Restricted Mode* › **Trust** |
+| `'code' is not recognized` trong PowerShell | Bỏ dấu tích **Add to PATH** khi cài, hoặc chưa mở cửa sổ mới | Mở cửa sổ mới; nếu vẫn lỗi, chạy lại trình cài VS Code và tích **Add to PATH** |
+| Terminal của VS Code báo *running scripts is disabled on this system* | PowerShell chặn script kích hoạt `.venv` | Xem hai cách xử lý ở 8.4 |
 | `curl` trên PowerShell báo tham số lạ | `curl` là alias của `Invoke-WebRequest` | Gõ `curl.exe` |
 
 Hai lỗi đầu, ảnh chụp kết quả thật:
 
 ![Lỗi khi chưa đặt ANTHROPIC_API_KEY](hinh-anh/term-05-loi-thieu-key.svg)
 
-*Hình 11.1: Chưa đặt biến môi trường: SDK báo lỗi ngay trên máy, chưa gửi request nào nên không tốn tiền.*
+*Hình 12.1: Chưa đặt biến môi trường: SDK báo lỗi ngay trên máy, chưa gửi request nào nên không tốn tiền.*
 
 ![Lỗi 401 khi API key sai](hinh-anh/term-06-loi-401.svg)
 
-*Hình 11.2: Key sai: server trả `401 Unauthorized` với `authentication_error`. Mọi response đều có `request-id`; gửi kèm mã này khi liên hệ support.*
+*Hình 12.2: Key sai: server trả `401 Unauthorized` với `authentication_error`. Mọi response đều có `request-id`; gửi kèm mã này khi liên hệ support.*
 
 ---
 
-## Bước 12 (tuỳ chọn): Đăng nhập bằng ant CLI thay cho API key
+## Bước 13 (tuỳ chọn): Đăng nhập bằng ant CLI thay cho API key
 
 Tài liệu chính thức **khuyến nghị cách này cho phát triển trên máy cá nhân**, vì không phải tạo và tự giữ API key:
 
@@ -656,7 +789,7 @@ Tài liệu chính thức **khuyến nghị cách này cho phát triển trên m
 4. Đăng nhập trong WSL thì cũng phải **chạy code trong WSL** để code tìm thấy thông tin đăng nhập.
 5. Kiểm tra đang dùng thông tin xác thực nào: `ant auth status`.
 
-Cách này vẫn dùng chung credit của organization, nên **Bước 3 vẫn bắt buộc**. Trên Windows, người mới thường thấy dùng API key (Bước 4, 5) đơn giản hơn.
+Cách này vẫn dùng chung credit của organization, nên **Bước 3 vẫn bắt buộc**. Trên Windows, người mới thường thấy dùng API key (Bước 4, 5) đơn giản hơn. (Nếu vẫn muốn dùng cách này với VS Code trên Windows, cần extension **WSL** của Microsoft để mở project bên trong WSL; ngoài phạm vi hướng dẫn này.)
 
 ---
 
@@ -684,3 +817,8 @@ Tài liệu đã dùng:
 | How do I pay for my Claude API usage? (Help Center) | https://support.claude.com/en/articles/8977456-how-do-i-pay-for-my-claude-api-usage |
 | Supported regions | https://www.anthropic.com/legal/supported-regions |
 | Using Python on Windows | https://docs.python.org/3/using/windows.html |
+| Download Visual Studio Code | https://code.visualstudio.com/download |
+| Visual Studio Code on Windows (cài đặt) | https://code.visualstudio.com/docs/setup/windows |
+| Python in Visual Studio Code | https://code.visualstudio.com/docs/languages/python |
+| Python environments in VS Code | https://code.visualstudio.com/docs/python/environments |
+| Extension Python (Marketplace) | https://marketplace.visualstudio.com/items?itemName=ms-python.python |

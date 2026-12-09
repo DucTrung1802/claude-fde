@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="470" viewBox="0 0 1040 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d97757"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="470" rx="16" fill="#faf9f5"/>
+  <text x="30" y="40" font-size="20" font-weight="700" fill="#1f1e1d">Bấm ▶ Run Python File và đọc kết quả trong terminal</text>
+  <text x="30" y="64" font-size="13.5" fill="#6b6862">Ảnh minh họa: câu trả lời và số token mỗi lần chạy một khác. Hướng dẫn này không chạy thật đoạn code.</text>
+
+  <g filter="url(#sh)"><rect x="30" y="86" width="980" height="360" fill="#1e1e1e"/></g>
+  <!-- tab bar -->
+  <rect x="30" y="86" width="980" height="32" fill="#252526"/>
+  <rect x="30" y="86" width="140" height="32" fill="#1e1e1e"/>
+  <rect x="30" y="86" width="140" height="1.5" fill="#0078d4"/>
+  <text x="44" y="107" font-size="12.5" fill="#ffffff"><tspan fill="#3b82c4">●</tspan> quickstart.py   <tspan fill="#cccccc">✕</tspan></text>
+  <rect x="930" y="91" width="40" height="22" rx="4" fill="#3a3d41" stroke="#d97757" stroke-width="2.2"/>
+  <path d="M945 96 l11 6 l-11 6 z" fill="#89d185"/>
+  <text x="976" y="107" font-size="12" fill="#cccccc">∨</text>
+  <!-- tooltip -->
+  <rect x="806" y="124" width="150" height="24" rx="3" fill="#252526" stroke="#454545"/>
+  <text x="881" y="141" text-anchor="middle" font-size="12" fill="#cccccc">Run Python File</text>
+
+  <g font-family="Cascadia Mono, Consolas, monospace" font-size="12.5" style="white-space:pre">
+    <text x="46" y="146" fill="#6e7681">6&#160;&#160;&#160;<tspan fill="#9cdcfe">message</tspan><tspan fill="#d4d4d4"> = </tspan><tspan fill="#9cdcfe">client</tspan><tspan fill="#d4d4d4">.</tspan><tspan fill="#9cdcfe">messages</tspan><tspan fill="#d4d4d4">.</tspan><tspan fill="#dcdcaa">create</tspan><tspan fill="#d4d4d4">(</tspan></text>
+    <text x="46" y="164" fill="#6e7681">7&#160;&#160;&#160;<tspan fill="#9cdcfe">&#160;&#160;&#160;&#160;model</tspan><tspan fill="#d4d4d4">=</tspan><tspan fill="#ce9178">"claude-opus-5-5"</tspan><tspan fill="#d4d4d4">,</tspan></text>
+    <text x="46" y="182" fill="#6e7681">8&#160;&#160;&#160;<tspan fill="#9cdcfe">&#160;&#160;&#160;&#160;max_tokens</tspan><tspan fill="#d4d4d4">=</tspan><tspan fill="#b5cea8">1024</tspan><tspan fill="#d4d4d4">,</tspan></text>
+    <text x="46" y="200" fill="#6e7681">9&#160;&#160;&#160;<tspan fill="#9cdcfe">&#160;&#160;&#160;&#160;messages</tspan><tspan fill="#d4d4d4">=[{</tspan><tspan fill="#ce9178">"role"</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#ce9178">"user"</tspan><tspan fill="#d4d4d4">, </tspan><tspan fill="#ce9178">"content"</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#ce9178">"say 'hi'"</tspan><tspan fill="#d4d4d4">}],</tspan></text>
+    <text x="46" y="218" fill="#6e7681">10&#160;&#160;<tspan fill="#d4d4d4">)</tspan></text>
+  </g>
+
+  <!-- panel -->
+  <rect x="30" y="236" width="980" height="210" fill="#181818"/>
+  <line x1="30" y1="236" x2="1010" y2="236" stroke="#2b2b2b"/>
+  <g font-size="11.5" fill="#9d9d9d">
+    <text x="46" y="258">PROBLEMS</text><text x="118" y="258">OUTPUT</text><text x="180" y="258">DEBUG CONSOLE</text>
+    <text x="282" y="258" fill="#e7e7e7">TERMINAL</text><text x="352" y="258">PORTS</text>
+  </g>
+  <rect x="282" y="264" width="58" height="1.5" fill="#0078d4"/>
+  <text x="996" y="258" text-anchor="end" font-size="11.5" fill="#9d9d9d">Python  +  ∨  ···  ∧  ✕</text>
+  <g font-family="Cascadia Mono, Consolas, monospace" font-size="12.5" style="white-space:pre">
+    <text x="46" y="292"><tspan fill="#89d185">(.venv) </tspan><tspan fill="#6cb6ff">PS C:\Users\An\claude-quickstart&gt; </tspan><tspan fill="#f0f0f0">&amp; c:/Users/An/claude-quickstart/.venv/Scripts/python.exe</tspan></text>
+    <text x="46" y="314" fill="#f0f0f0">c:/Users/An/claude-quickstart/quickstart.py</text>
+    <text x="46" y="338" fill="#f0f0f0">Hi!</text>
+    <text x="46" y="360" fill="#c9c9c9">---</text>
+    <text x="46" y="382" fill="#7ee787">Input tokens : 12</text>
+    <text x="46" y="404" fill="#7ee787">Output tokens: 20</text>
+    <text x="46" y="428"><tspan fill="#89d185">(.venv) </tspan><tspan fill="#6cb6ff">PS C:\Users\An\claude-quickstart&gt; </tspan><tspan fill="#ffffff">▌</tspan></text>
+  </g>
+  <rect x="40" y="322" width="60" height="22" rx="3" fill="none" stroke="#d97757" stroke-width="2"/>
+  <line x1="300" y1="342" x2="108" y2="336" stroke="#d97757" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="308" y="347" font-size="13" fill="#ffb999">câu trả lời của Claude</text>
+  <line x1="300" y1="394" x2="210" y2="394" stroke="#d97757" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="308" y="399" font-size="13" fill="#ffb999">số token thật, căn cứ tính tiền (output gồm cả token suy nghĩ của model)</text>
+</svg>

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d97757"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="680" rx="16" fill="#faf9f5"/>
+  <text x="30" y="40" font-size="20" font-weight="700" fill="#1f1e1d">Các vùng chính của cửa sổ VS Code (project claude-quickstart đang mở)</text>
+  <text x="30" y="64" font-size="13.5" fill="#6b6862">Ảnh minh họa vẽ lại, giao diện Dark Modern mặc định. Bố cục trên máy bạn giống vậy, chỉ khác số phiên bản và đường dẫn.</text>
+
+  <g filter="url(#sh)"><rect x="30" y="86" width="770" height="560" fill="#1e1e1e"/></g>
+  <!-- title bar -->
+  <rect x="30" y="86" width="770" height="30" fill="#3c3c3c"/>
+  <text x="44" y="106" font-size="12" fill="#cccccc">≡   File   Edit   Selection   View   Go   Run   Terminal   Help</text>
+  <rect x="440" y="92" width="210" height="19" rx="5" fill="#2b2b2b" stroke="#555"/>
+  <text x="545" y="106" text-anchor="middle" font-size="11.5" fill="#bbbbbb">⌕  claude-quickstart</text>
+  <text x="740" y="106" font-size="12" fill="#cccccc">—   ☐   ✕</text>
+
+  <!-- activity bar -->
+  <rect x="30" y="116" width="48" height="506" fill="#333333"/>
+  <rect x="30" y="122" width="2" height="34" fill="#ffffff"/>
+  <g fill="none" stroke="#ffffff" stroke-width="1.8">
+    <path d="M46 128 h11 l6 6 v16 h-17 z"/><path d="M57 128 v6 h6"/>
+  </g>
+  <g fill="none" stroke="#858585" stroke-width="1.8">
+    <circle cx="52" cy="180" r="6"/><path d="M56.5 184.5 l6 6"/>
+    <circle cx="48" cy="216" r="2.5"/><circle cx="60" cy="216" r="2.5"/><circle cx="48" cy="232" r="2.5"/><path d="M48 218.5 v11 M60 218.5 c0 6 -12 4 -12 11"/>
+    <path d="M47 256 l12 8 l-12 8 z"/>
+    <rect x="45" y="296" width="8" height="8"/><rect x="55" y="296" width="8" height="8"/><rect x="45" y="306" width="8" height="8"/><rect x="57" y="304" width="8" height="8" transform="rotate(45 61 308)"/>
+  </g>
+
+  <!-- side bar: explorer -->
+  <rect x="78" y="116" width="214" height="506" fill="#252526"/>
+  <text x="96" y="138" font-size="11" fill="#bbbbbb">EXPLORER</text>
+  <text x="270" y="138" font-size="12" fill="#bbbbbb">···</text>
+  <text x="86" y="162" font-size="11.5" font-weight="700" fill="#cccccc">∨ CLAUDE-QUICKSTART</text>
+  <g font-size="12.5" fill="#cccccc">
+    <text x="98" y="186">›  .venv</text>
+    <text x="98" y="208">›  .vscode</text>
+    <text x="116" y="230" fill="#8b8b8b">.gitignore</text>
+    <text x="116" y="252"><tspan fill="#cbcb41">{}</tspan> body.json</text>
+    <rect x="78" y="260" width="214" height="22" fill="#37373d"/>
+    <rect x="78" y="260" width="214" height="22" fill="none" stroke="#0078d4"/>
+    <text x="116" y="275"><tspan fill="#3b82c4">●</tspan> quickstart.py</text>
+    <text x="116" y="296"><tspan fill="#519aba">ⓘ</tspan> README.md</text>
+    <text x="116" y="318"><tspan fill="#6d8086">≡</tspan> requirements.txt</text>
+  </g>
+
+  <!-- tabs -->
+  <rect x="292" y="116" width="508" height="32" fill="#252526"/>
+  <rect x="292" y="116" width="140" height="32" fill="#1e1e1e"/>
+  <rect x="292" y="116" width="140" height="1.5" fill="#0078d4"/>
+  <text x="306" y="137" font-size="12.5" fill="#ffffff"><tspan fill="#3b82c4">●</tspan> quickstart.py   <tspan fill="#cccccc">✕</tspan></text>
+  <!-- run button -->
+  <rect x="726" y="121" width="40" height="22" rx="4" fill="#3a3d41" stroke="#d97757" stroke-width="2"/>
+  <path d="M741 126 l11 6 l-11 6 z" fill="#89d185"/>
+  <text x="772" y="137" font-size="12" fill="#cccccc">∨</text>
+  <text x="304" y="164" font-size="11.5" fill="#a9a9a9">quickstart.py › ...</text>
+
+  <!-- code -->
+  <g font-family="Cascadia Mono, Consolas, monospace" font-size="12.5" style="white-space:pre">
+    <g fill="#6e7681" text-anchor="end">
+      <text x="320" y="190">1</text><text x="320" y="208">2</text><text x="320" y="226">3</text><text x="320" y="244">4</text>
+      <text x="320" y="262">5</text><text x="320" y="280">6</text><text x="320" y="298">7</text><text x="320" y="316">8</text>
+      <text x="320" y="334">9</text><text x="320" y="352">10</text><text x="320" y="370">11</text><text x="320" y="388">12</text>
+      <text x="320" y="406">13</text><text x="320" y="424">14</text>
+    </g>
+    <text x="336" y="190"><tspan fill="#c586c0">import</tspan><tspan fill="#4ec9b0"> anthropic</tspan></text>
+    <text x="336" y="226" fill="#6a9955"># SDK tự đọc API key từ biến môi trường ANTHROPIC_API_KEY</text>
+    <text x="336" y="244"><tspan fill="#9cdcfe">client</tspan><tspan fill="#d4d4d4"> = </tspan><tspan fill="#4ec9b0">anthropic</tspan><tspan fill="#d4d4d4">.</tspan><tspan fill="#4ec9b0">Anthropic</tspan><tspan fill="#d4d4d4">()</tspan></text>
+    <text x="336" y="280"><tspan fill="#9cdcfe">message</tspan><tspan fill="#d4d4d4"> = </tspan><tspan fill="#9cdcfe">client</tspan><tspan fill="#d4d4d4">.</tspan><tspan fill="#9cdcfe">messages</tspan><tspan fill="#d4d4d4">.</tspan><tspan fill="#dcdcaa">create</tspan><tspan fill="#d4d4d4">(</tspan></text>
+    <text x="336" y="298"><tspan fill="#9cdcfe">&#160;&#160;&#160;&#160;model</tspan><tspan fill="#d4d4d4">=</tspan><tspan fill="#ce9178">"claude-opus-5-5"</tspan><tspan fill="#d4d4d4">,</tspan></text>
+    <text x="336" y="316"><tspan fill="#9cdcfe">&#160;&#160;&#160;&#160;max_tokens</tspan><tspan fill="#d4d4d4">=</tspan><tspan fill="#b5cea8">1024</tspan><tspan fill="#d4d4d4">,</tspan></text>
+    <text x="336" y="334"><tspan fill="#9cdcfe">&#160;&#160;&#160;&#160;messages</tspan><tspan fill="#d4d4d4">=[{</tspan><tspan fill="#ce9178">"role"</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#ce9178">"user"</tspan><tspan fill="#d4d4d4">, </tspan><tspan fill="#ce9178">"content"</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#ce9178">"say 'hi'"</tspan><tspan fill="#d4d4d4">}],</tspan></text>
+    <text x="336" y="352" fill="#d4d4d4">)</text>
+    <text x="336" y="388" fill="#6a9955"># In phần chữ trong câu trả lời</text>
+    <text x="336" y="406"><tspan fill="#c586c0">for</tspan><tspan fill="#9cdcfe"> block</tspan><tspan fill="#c586c0"> in</tspan><tspan fill="#9cdcfe"> message</tspan><tspan fill="#d4d4d4">.</tspan><tspan fill="#9cdcfe">content</tspan><tspan fill="#d4d4d4">:</tspan></text>
+    <text x="336" y="424"><tspan fill="#c586c0">&#160;&#160;&#160;&#160;if</tspan><tspan fill="#9cdcfe"> block</tspan><tspan fill="#d4d4d4">.</tspan><tspan fill="#9cdcfe">type</tspan><tspan fill="#d4d4d4"> == </tspan><tspan fill="#ce9178">"text"</tspan><tspan fill="#d4d4d4">: ...</tspan></text>
+  </g>
+
+  <!-- panel -->
+  <rect x="292" y="440" width="508" height="182" fill="#181818"/>
+  <line x1="292" y1="440" x2="800" y2="440" stroke="#2b2b2b"/>
+  <g font-size="11" fill="#9d9d9d">
+    <text x="306" y="462">PROBLEMS</text><text x="374" y="462">OUTPUT</text><text x="432" y="462">DEBUG CONSOLE</text>
+    <text x="530" y="462" fill="#e7e7e7">TERMINAL</text><text x="598" y="462">PORTS</text>
+  </g>
+  <rect x="530" y="468" width="56" height="1.5" fill="#0078d4"/>
+  <text x="700" y="462" font-size="11" fill="#9d9d9d">powershell  +  ∨  🗑  ✕</text>
+  <g font-family="Cascadia Mono, Consolas, monospace" font-size="12.5" style="white-space:pre">
+    <text x="306" y="494"><tspan fill="#89d185">(.venv)</tspan><tspan fill="#cccccc"> PS C:\Users\An\claude-quickstart&gt; </tspan><tspan fill="#ffffff">▌</tspan></text>
+  </g>
+
+  <!-- status bar -->
+  <rect x="30" y="622" width="770" height="24" fill="#007acc"/>
+  <text x="44" y="639" font-size="11.5" fill="#ffffff">⊗ 0  ⚠ 0</text>
+  <rect x="660" y="624" width="134" height="20" fill="none" stroke="#ffd2bf" stroke-width="1.6"/>
+  <text x="430" y="639" font-size="11.5" fill="#ffffff">Ln 6, Col 1   UTF-8   CRLF   {} Python</text>
+  <text x="666" y="639" font-size="11.5" fill="#ffffff">3.12.10 (.venv: venv)</text>
+
+  <!-- callouts -->
+  <g font-size="13.5" fill="#3d3a35">
+    <circle cx="840" cy="128" r="13" fill="#d97757"/><text x="840" y="133" text-anchor="middle" font-weight="700" fill="#fff">1</text>
+    <text x="862" y="125" font-weight="700" fill="#1f1e1d">Activity Bar</text>
+    <text x="862" y="144">Explorer (Ctrl+Shift+E), Extensions</text>
+    <text x="862" y="161">(Ctrl+Shift+X) và các chế độ khác.</text>
+
+    <circle cx="840" cy="204" r="13" fill="#d97757"/><text x="840" y="209" text-anchor="middle" font-weight="700" fill="#fff">2</text>
+    <text x="862" y="201" font-weight="700" fill="#1f1e1d">Explorer</text>
+    <text x="862" y="220">Cây thư mục của project đang mở.</text>
+    <text x="862" y="237">Bấm vào file để mở trong editor.</text>
+
+    <circle cx="840" cy="280" r="13" fill="#d97757"/><text x="840" y="285" text-anchor="middle" font-weight="700" fill="#fff">3</text>
+    <text x="862" y="277" font-weight="700" fill="#1f1e1d">Editor</text>
+    <text x="862" y="296">Nơi viết code. Ctrl+S để lưu; tab có</text>
+    <text x="862" y="313">dấu ● là file chưa lưu.</text>
+
+    <circle cx="840" cy="356" r="13" fill="#d97757"/><text x="840" y="361" text-anchor="middle" font-weight="700" fill="#fff">4</text>
+    <text x="862" y="353" font-weight="700" fill="#1f1e1d">Nút ▶ Run Python File</text>
+    <text x="862" y="372">Chạy file đang mở bằng Python của</text>
+    <text x="862" y="389">project. Chỉ hiện khi mở file .py.</text>
+
+    <circle cx="840" cy="456" r="13" fill="#d97757"/><text x="840" y="461" text-anchor="middle" font-weight="700" fill="#fff">5</text>
+    <text x="862" y="453" font-weight="700" fill="#1f1e1d">Terminal (Ctrl+`)</text>
+    <text x="862" y="472">PowerShell nằm ngay trong VS Code,</text>
+    <text x="862" y="489">đứng sẵn ở thư mục project.</text>
+    <text x="862" y="506"><tspan font-family="Cascadia Mono, Consolas, monospace" font-size="12.5">(.venv)</tspan> = môi trường ảo đang bật.</text>
+
+    <circle cx="840" cy="572" r="13" fill="#d97757"/><text x="840" y="577" text-anchor="middle" font-weight="700" fill="#fff">6</text>
+    <text x="862" y="569" font-weight="700" fill="#1f1e1d">Status Bar: Python đang dùng</text>
+    <text x="862" y="588">Phải là bản trong .venv. Bấm vào đây</text>
+    <text x="862" y="605">để đổi (Python: Select Interpreter).</text>
+  </g>
+  <!-- badges on regions -->
+  <g font-size="13.5" font-weight="700" fill="#fff" text-anchor="middle">
+    <circle cx="54" cy="360" r="13" fill="#d97757" stroke="#fff" stroke-width="2"/><text x="54" y="365">1</text>
+    <circle cx="262" cy="400" r="13" fill="#d97757" stroke="#fff" stroke-width="2"/><text x="262" y="405">2</text>
+    <circle cx="760" cy="300" r="13" fill="#d97757" stroke="#fff" stroke-width="2"/><text x="760" y="305">3</text>
+    <circle cx="706" cy="132" r="13" fill="#d97757" stroke="#fff" stroke-width="2"/><text x="706" y="137">4</text>
+    <circle cx="760" cy="560" r="13" fill="#d97757" stroke="#fff" stroke-width="2"/><text x="760" y="565">5</text>
+    <circle cx="640" cy="606" r="13" fill="#d97757" stroke="#fff" stroke-width="2"/><text x="640" y="611">6</text>
+  </g>
+</svg>

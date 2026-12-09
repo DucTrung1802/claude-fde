@@ -1,0 +1,4 @@
+{
+  // VS Code sẽ gợi ý cài các extension này khi mở thư mục project
+  "recommendations": ["ms-python.python"]
+}

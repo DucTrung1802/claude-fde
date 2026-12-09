@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="1040" height="520" rx="16" fill="#faf9f5"/>
+  <text x="30" y="40" font-size="20" font-weight="700" fill="#1f1e1d">Cài extension Python trong VS Code (Extensions view, Ctrl+Shift+X)</text>
+  <text x="30" y="64" font-size="13.5" fill="#6b6862">Ảnh minh họa vẽ lại. Thứ tự kết quả tìm kiếm trên máy bạn có thể khác; chọn đúng mục "Python" của Microsoft có dấu tích xanh.</text>
+
+  <g filter="url(#sh)"><rect x="30" y="86" width="600" height="410" fill="#252526"/></g>
+  <rect x="30" y="86" width="600" height="28" fill="#3c3c3c"/>
+  <text x="44" y="105" font-size="12" fill="#cccccc">≡   File   Edit   Selection   View   Go   Run   Terminal   Help</text>
+  <!-- activity bar -->
+  <rect x="30" y="114" width="48" height="382" fill="#333333"/>
+  <g fill="none" stroke="#858585" stroke-width="1.8">
+    <path d="M46 126 h11 l6 6 v16 h-17 z"/>
+    <circle cx="52" cy="178" r="6"/><path d="M56.5 182.5 l6 6"/>
+    <path d="M47 214 l12 8 l-12 8 z"/>
+  </g>
+  <rect x="30" y="248" width="2" height="34" fill="#ffffff"/>
+  <g fill="none" stroke="#ffffff" stroke-width="1.8">
+    <rect x="45" y="256" width="8" height="8"/><rect x="55" y="256" width="8" height="8"/><rect x="45" y="266" width="8" height="8"/><rect x="57" y="264" width="8" height="8" transform="rotate(45 61 268)"/>
+  </g>
+
+  <text x="94" y="138" font-size="11" fill="#bbbbbb">EXTENSIONS: MARKETPLACE</text>
+  <rect x="92" y="150" width="526" height="26" fill="#3c3c3c" stroke="#d97757" stroke-width="2"/>
+  <text x="102" y="168" font-size="13" fill="#ffffff">python</text>
+
+  <!-- result 1 -->
+  <rect x="78" y="186" width="552" height="74" fill="#37373d"/>
+  <rect x="78" y="186" width="552" height="74" fill="none" stroke="#0078d4"/>
+  <g transform="translate(92,198)">
+    <path d="M24 0 c-10 0 -12 4 -12 8 v5 h12 v2 h-17 c-5 0 -7 5 -7 11 c0 7 3 11 7 11 h4 v-6 c0 -4 3 -7 7 -7 h12 c4 0 6 -3 6 -6 v-10 c0 -4 -4 -8 -12 -8 z" fill="#3b77a8"/>
+    <path d="M26 50 c10 0 12 -4 12 -8 v-5 h-12 v-2 h17 c5 0 7 -5 7 -11 c0 -7 -3 -11 -7 -11 h-4 v6 c0 4 -3 7 -7 7 h-12 c-4 0 -6 3 -6 6 v10 c0 4 4 8 12 8 z" fill="#ffd43b"/>
+  </g>
+  <text x="160" y="208" font-size="14" font-weight="700" fill="#ffffff">Python</text>
+  <text x="160" y="228" font-size="12" fill="#cccccc">Python language support with extension access points for IntelliSense...</text>
+  <text x="160" y="249" font-size="12" fill="#cccccc"><tspan fill="#3794ff">✔</tspan> Microsoft</text>
+  <rect x="560" y="234" width="56" height="20" rx="2" fill="#0e639c" stroke="#d97757" stroke-width="2.2"/>
+  <text x="588" y="248" text-anchor="middle" font-size="12" fill="#ffffff">Install</text>
+
+  <!-- result 2 -->
+  <rect x="92" y="276" width="50" height="50" rx="6" fill="#3a3d41"/>
+  <text x="117" y="308" text-anchor="middle" font-size="22" fill="#4fc1ff">⚡</text>
+  <text x="160" y="288" font-size="14" font-weight="700" fill="#ffffff">Pylance</text>
+  <text x="160" y="308" font-size="12" fill="#cccccc">A performant, feature-rich language server for Python in VS Code</text>
+  <text x="160" y="328" font-size="12" fill="#cccccc"><tspan fill="#3794ff">✔</tspan> Microsoft</text>
+  <rect x="560" y="314" width="56" height="20" rx="2" fill="#0e639c"/>
+  <text x="588" y="328" text-anchor="middle" font-size="12" fill="#ffffff">Install</text>
+
+  <!-- result 3 -->
+  <rect x="92" y="352" width="50" height="50" rx="6" fill="#3a3d41"/>
+  <text x="117" y="384" text-anchor="middle" font-size="22" fill="#ffd43b">🐞</text>
+  <text x="160" y="364" font-size="14" font-weight="700" fill="#ffffff">Python Debugger</text>
+  <text x="160" y="384" font-size="12" fill="#cccccc">Python Debugger extension using debugpy.</text>
+  <text x="160" y="404" font-size="12" fill="#cccccc"><tspan fill="#3794ff">✔</tspan> Microsoft</text>
+  <rect x="560" y="390" width="56" height="20" rx="2" fill="#0e639c"/>
+  <text x="588" y="404" text-anchor="middle" font-size="12" fill="#ffffff">Install</text>
+
+  <text x="160" y="446" font-size="12" fill="#8b8b8b">... (các extension khác, không cần cài)</text>
+
+  <!-- notes -->
+  <g font-size="14" fill="#3d3a35">
+    <circle cx="672" cy="164" r="14" fill="#d97757"/><text x="672" y="169" text-anchor="middle" font-weight="700" fill="#fff">1</text>
+    <text x="696" y="160" font-weight="700" fill="#1f1e1d">Mở Extensions và gõ "python"</text>
+    <text x="696" y="181">Bấm biểu tượng 4 ô vuông ở Activity Bar,</text>
+    <text x="696" y="200">hoặc phím tắt Ctrl+Shift+X.</text>
+
+    <circle cx="672" cy="246" r="14" fill="#d97757"/><text x="672" y="251" text-anchor="middle" font-weight="700" fill="#fff">2</text>
+    <text x="696" y="242" font-weight="700" fill="#1f1e1d">Chọn "Python" của Microsoft › Install</text>
+    <text x="696" y="263">Nhà phát hành ghi Microsoft, có dấu ✔ xanh.</text>
+    <text x="696" y="282">Cẩn thận extension giả mạo tên tương tự.</text>
+
+    <circle cx="672" cy="332" r="14" fill="#d97757"/><text x="672" y="337" text-anchor="middle" font-weight="700" fill="#fff">3</text>
+    <text x="696" y="328" font-weight="700" fill="#1f1e1d">Pylance, Python Debugger tự cài kèm</text>
+    <text x="696" y="349">Không cần bấm Install riêng cho hai mục</text>
+    <text x="696" y="368">này; extension Python tự kéo chúng về.</text>
+
+    <circle cx="672" cy="418" r="14" fill="#d97757"/><text x="672" y="423" text-anchor="middle" font-weight="700" fill="#fff">4</text>
+    <text x="696" y="414" font-weight="700" fill="#1f1e1d">Xong khi nút đổi thành Disable/Uninstall</text>
+    <text x="696" y="435">Thanh trạng thái sẽ hiện thêm phiên bản</text>
+    <text x="696" y="454">Python mỗi khi bạn mở một file .py.</text>
+  </g>
+</svg>

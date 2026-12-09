@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a8578"/>
+    </marker>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="600" rx="16" fill="#faf9f5"/>
+  <text x="40" y="50" font-size="24" font-weight="700" fill="#1f1e1d">Người dùng Claude khác với code dùng Claude</text>
+  <text x="40" y="78" font-size="15" fill="#6b6862">Con người chat với Claude trên claude.ai. Máy/code phải gọi Claude API, quản lý tại platform.claude.com.</text>
+
+  <!-- ===== LEFT: human ===== -->
+  <g filter="url(#sh)">
+    <rect x="40" y="105" width="430" height="80" rx="14" fill="#eef7f1" stroke="#2e7d4f" stroke-width="2"/>
+  </g>
+  <!-- person icon -->
+  <circle cx="88" cy="134" r="11" fill="none" stroke="#2e7d4f" stroke-width="3"/>
+  <path d="M68,168 Q88,146 108,168" fill="none" stroke="#2e7d4f" stroke-width="3" stroke-linecap="round"/>
+  <text x="128" y="138" font-size="19" font-weight="700" fill="#1f1e1d">Con người</text>
+  <text x="128" y="163" font-size="14.5" fill="#3d3a35">chat, hỏi đáp, viết, làm việc hằng ngày</text>
+
+  <line x1="255" y1="185" x2="255" y2="211" stroke="#8a8578" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <g filter="url(#sh)">
+    <rect x="40" y="215" width="430" height="190" rx="14" fill="#fff" stroke="#2e7d4f" stroke-width="2"/>
+  </g>
+  <text x="60" y="246" font-size="13.5" fill="#6b6862">Dùng qua</text>
+  <text x="60" y="276" font-size="24" font-weight="700" fill="#2e7d4f">claude.ai</text>
+  <g font-size="14.5" fill="#3d3a35">
+    <text x="60" y="306">• Trang web claude.ai, app trên máy tính và điện thoại</text>
+    <text x="60" y="331">• Đăng nhập rồi chat trực tiếp, không cần viết code</text>
+    <text x="60" y="356">• Không cần API key</text>
+    <text x="60" y="386"><tspan font-weight="700">Gói:</tspan> Free (miễn phí) hoặc Pro / Max / Ultra / Team</text>
+  </g>
+
+  <!-- ===== RIGHT: code ===== -->
+  <g filter="url(#sh)">
+    <rect x="530" y="105" width="430" height="80" rx="14" fill="#eef4fb" stroke="#4a7fb5" stroke-width="2"/>
+  </g>
+  <!-- code icon -->
+  <rect x="566" y="122" width="46" height="46" rx="8" fill="#4a7fb5"/>
+  <text x="589" y="152" text-anchor="middle" font-family="Cascadia Mono, Consolas, monospace" font-size="17" font-weight="700" fill="#fff">&lt;/&gt;</text>
+  <text x="628" y="138" font-size="19" font-weight="700" fill="#1f1e1d">Máy / code của bạn</text>
+  <text x="628" y="163" font-size="14.5" fill="#3d3a35">ứng dụng, script, chatbot, agent tự động</text>
+
+  <line x1="745" y1="185" x2="745" y2="211" stroke="#8a8578" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <g filter="url(#sh)">
+    <rect x="530" y="215" width="430" height="190" rx="14" fill="#fff" stroke="#4a7fb5" stroke-width="2.5"/>
+  </g>
+  <text x="550" y="246" font-size="13.5" fill="#6b6862">Dùng qua Claude API, quản lý tại</text>
+  <text x="550" y="276" font-size="24" font-weight="700" fill="#2e5d8a">platform.claude.com</text>
+  <g font-size="14.5" fill="#3d3a35">
+    <text x="550" y="306">• Claude Console: tạo API key, nạp credit, xem chi phí</text>
+    <text x="550" y="331">• Code gửi request tới <tspan font-family="Cascadia Mono, Consolas, monospace" font-size="13.5">api.anthropic.com</tspan></text>
+    <text x="550" y="356">• Bắt buộc có API key (hoặc đăng nhập ant CLI)</text>
+    <text x="550" y="386"><tspan font-weight="700">Trả phí:</tspan> theo số token, bằng credit nạp trước</text>
+  </g>
+  <rect x="826" y="223" width="126" height="24" rx="12" fill="#d97757"/>
+  <text x="889" y="240" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">HƯỚNG DẪN NÀY</text>
+
+  <!-- ===== converge to models ===== -->
+  <path d="M255,405 L255,440 L470,440 L470,466" fill="none" stroke="#8a8578" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M745,405 L745,440 L530,440 L530,466" fill="none" stroke="#8a8578" stroke-width="2.5" marker-end="url(#a)"/>
+  <g filter="url(#sh)">
+    <rect x="260" y="470" width="480" height="58" rx="14" fill="#fff4ec" stroke="#d97757" stroke-width="2"/>
+  </g>
+  <text x="500" y="495" text-anchor="middle" font-size="16" font-weight="700" fill="#1f1e1d">Cùng là các Claude model</text>
+  <text x="500" y="517" text-anchor="middle" font-size="14.5" fill="#3d3a35">Fable · Opus · Sonnet · Haiku</text>
+
+  <text x="40" y="560" font-size="14" fill="#3d3a35"><tspan font-weight="700">Hai tài khoản, hai cách tính tiền riêng:</tspan> trả gói Pro trên claude.ai không có credit để code gọi API.</text>
+  <text x="40" y="582" font-size="13.5" fill="#6b6862">Ngoại lệ: gói Max, Ultra, Team có kèm credit API hằng tháng, phải liên kết với một organization trên Claude Console (mục 3.6).</text>
+</svg>

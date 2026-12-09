@@ -1,0 +1,5 @@
+# Môi trường ảo Python, tạo lại bằng: python -m venv .venv
+.venv/
+__pycache__/
+# Không bao giờ commit file chứa API key
+.env
