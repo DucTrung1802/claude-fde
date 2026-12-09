@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="226" viewBox="0 0 980 226">
+<rect width="980" height="226" rx="12" fill="#1e1e2a"/>
+<rect width="980" height="40" rx="12" fill="#2d2d3a"/>
+<rect y="28" width="980" height="12" fill="#2d2d3a"/>
+<circle cx="24" cy="20" r="6.5" fill="#ff5f57"/><circle cx="46" cy="20" r="6.5" fill="#febc2e"/><circle cx="68" cy="20" r="6.5" fill="#28c840"/>
+<text x="490.0" y="25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#b8b8c8">Lỗi thật khi API key sai: HTTP 401</text>
+<text x="20" y="70" font-family="Cascadia Mono, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6cb6ff">PS C:\Users\An&gt; </tspan><tspan fill="#f0f0f0">curl.exe -i https://api.anthropic.com/v1/messages ... (key sai)</tspan></text>
+<text x="20" y="92" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#ff7b72" xml:space="preserve">HTTP/1.1 401 Unauthorized</text>
+<text x="20" y="114" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#c9c9c9" xml:space="preserve">request-id: req_011Chq8aQHhn9LtdRnzr8De5</text>
+<text x="20" y="136" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#c9c9c9" xml:space="preserve">...</text>
+<text x="20" y="158" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#ff7b72" xml:space="preserve">{"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},</text>
+<text x="20" y="180" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#ff7b72" xml:space="preserve"> "request_id":"req_011Chq8aQHhn9LtdRnzr8De5"}</text>
+</svg>

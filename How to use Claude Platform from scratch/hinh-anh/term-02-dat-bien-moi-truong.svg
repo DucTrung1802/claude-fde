@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="226" viewBox="0 0 980 226">
+<rect width="980" height="226" rx="12" fill="#1e1e2a"/>
+<rect width="980" height="40" rx="12" fill="#2d2d3a"/>
+<rect y="28" width="980" height="12" fill="#2d2d3a"/>
+<circle cx="24" cy="20" r="6.5" fill="#ff5f57"/><circle cx="46" cy="20" r="6.5" fill="#febc2e"/><circle cx="68" cy="20" r="6.5" fill="#28c840"/>
+<text x="490.0" y="25" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#b8b8c8">Windows PowerShell: lưu API key vào biến môi trường</text>
+<text x="20" y="70" font-family="Cascadia Mono, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6cb6ff">PS C:\Users\An&gt; </tspan><tspan fill="#f0f0f0">setx ANTHROPIC_API_KEY "sk-ant-api03-..."</tspan></text>
+<text x="20" y="92" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#7ee787" xml:space="preserve">SUCCESS: Specified value was saved.</text>
+<text x="20" y="136" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#e3b341" xml:space="preserve"># Đóng cửa sổ này, mở PowerShell MỚI rồi kiểm tra:</text>
+<text x="20" y="158" font-family="Cascadia Mono, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6cb6ff">PS C:\Users\An&gt; </tspan><tspan fill="#f0f0f0">$env:ANTHROPIC_API_KEY.Substring(0, 12)</tspan></text>
+<text x="20" y="180" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#7ee787" xml:space="preserve">sk-ant-api03</text>
+</svg>

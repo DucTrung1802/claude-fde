@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a8578"/>
+    </marker>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="560" rx="16" fill="#faf9f5"/>
+  <text x="40" y="50" font-size="24" font-weight="700" fill="#1f1e1d">Một lần gọi Messages API gồm những gì?</text>
+  <text x="40" y="78" font-size="15" fill="#6b6862">Code của bạn gửi HTTPS POST lên api.anthropic.com, nhận lại JSON. SDK tự điền phần header.</text>
+
+  <!-- client -->
+  <g filter="url(#sh)">
+    <rect x="40" y="110" width="200" height="120" rx="14" fill="#fff" stroke="#4a7fb5" stroke-width="2"/>
+    <rect x="760" y="110" width="200" height="120" rx="14" fill="#fff" stroke="#d97757" stroke-width="2"/>
+  </g>
+  <text x="140" y="155" text-anchor="middle" font-size="18" font-weight="700" fill="#1f1e1d">Code của bạn</text>
+  <text x="140" y="182" text-anchor="middle" font-size="14" fill="#3d3a35">Python SDK / cURL</text>
+  <text x="140" y="205" text-anchor="middle" font-size="13" fill="#6b6862">đọc ANTHROPIC_API_KEY</text>
+  <text x="860" y="155" text-anchor="middle" font-size="18" font-weight="700" fill="#1f1e1d">Claude API</text>
+  <text x="860" y="182" text-anchor="middle" font-size="13.5" fill="#3d3a35" font-family="Cascadia Mono, Consolas, monospace">api.anthropic.com</text>
+  <text x="860" y="205" text-anchor="middle" font-size="13" fill="#6b6862">trừ credit theo token</text>
+
+  <line x1="244" y1="150" x2="756" y2="150" stroke="#4a7fb5" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="500" y="140" text-anchor="middle" font-size="15" font-weight="600" fill="#2e5d8a">POST /v1/messages  (request)</text>
+  <line x1="756" y1="200" x2="244" y2="200" stroke="#d97757" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="500" y="225" text-anchor="middle" font-size="15" font-weight="600" fill="#a0522d">200 OK + JSON  (response)</text>
+
+  <!-- request detail -->
+  <g filter="url(#sh)">
+    <rect x="40" y="260" width="450" height="270" rx="14" fill="#fff" stroke="#4a7fb5" stroke-width="1.5"/>
+    <rect x="510" y="260" width="450" height="270" rx="14" fill="#fff" stroke="#d97757" stroke-width="1.5"/>
+  </g>
+  <text x="60" y="292" font-size="16" font-weight="700" fill="#2e5d8a">REQUEST</text>
+  <g font-family="Cascadia Mono, Consolas, monospace" font-size="13.5" fill="#3d3a35" xml:space="preserve" style="white-space:pre">
+    <text x="60" y="320" fill="#6b6862">// Headers</text>
+    <text x="60" y="342"><tspan fill="#2e5d8a">x-api-key</tspan>: sk-ant-api03-…</text>
+    <text x="60" y="362"><tspan fill="#2e5d8a">anthropic-version</tspan>: 2026-10-21</text>
+    <text x="60" y="382"><tspan fill="#2e5d8a">content-type</tspan>: application/json</text>
+    <text x="60" y="412" fill="#6b6862">// Body</text>
+    <text x="60" y="434">{ <tspan fill="#2e5d8a">"model"</tspan>: "claude-opus-5-5",</text>
+    <text x="60" y="454">&#160;&#160;<tspan fill="#2e5d8a">"max_tokens"</tspan>: 1000,</text>
+    <text x="60" y="474">&#160;&#160;<tspan fill="#2e5d8a">"messages"</tspan>: [</text>
+    <text x="60" y="494">&#160;&#160;&#160;&#160;{"role": "user", "content": "Xin chào"}</text>
+    <text x="60" y="514">&#160;&#160;] }</text>
+  </g>
+
+  <text x="530" y="292" font-size="16" font-weight="700" fill="#a0522d">RESPONSE</text>
+  <g font-family="Cascadia Mono, Consolas, monospace" font-size="13.5" fill="#3d3a35" xml:space="preserve" style="white-space:pre">
+    <text x="530" y="320">{ <tspan fill="#a0522d">"id"</tspan>: "msg_01…",</text>
+    <text x="530" y="340">&#160;&#160;<tspan fill="#a0522d">"role"</tspan>: "assistant",</text>
+    <text x="530" y="360">&#160;&#160;<tspan fill="#a0522d">"content"</tspan>: [</text>
+    <text x="530" y="380">&#160;&#160;&#160;&#160;{"type": "text", "text": "Xin chào! …"}</text>
+    <text x="530" y="400">&#160;&#160;],</text>
+    <text x="530" y="420">&#160;&#160;<tspan fill="#a0522d">"stop_reason"</tspan>: "end_turn",</text>
+    <text x="530" y="440">&#160;&#160;<tspan fill="#a0522d">"usage"</tspan>: {"input_tokens": …,</text>
+    <text x="530" y="460">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;"output_tokens": …} }</text>
+  </g>
+  <g font-size="13" fill="#6b6862">
+    <text x="530" y="490">content: câu trả lời · stop_reason: vì sao dừng</text>
+    <text x="530" y="510">usage: số token thật, là căn cứ tính tiền</text>
+  </g>
+</svg>

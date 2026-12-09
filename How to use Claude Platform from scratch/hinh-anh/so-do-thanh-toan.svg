@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a8578"/>
+    </marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e7d4f"/>
+    </marker>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="600" rx="16" fill="#faf9f5"/>
+  <text x="40" y="50" font-size="24" font-weight="700" fill="#1f1e1d">Tiền đi như thế nào: credit trả trước (prepaid credits)</text>
+  <text x="40" y="78" font-size="15" fill="#6b6862">Nạp trước, mỗi request thành công trừ dần theo số token. Hết credit thì API dừng, không tự tính nợ.</text>
+
+  <g filter="url(#sh)">
+    <rect x="40" y="110" width="250" height="170" rx="14" fill="#fff" stroke="#d97757" stroke-width="2"/>
+    <rect x="375" y="110" width="250" height="170" rx="14" fill="#fff4ec" stroke="#d97757" stroke-width="2.5"/>
+    <rect x="710" y="110" width="250" height="170" rx="14" fill="#fff" stroke="#4a7fb5" stroke-width="2"/>
+  </g>
+  <g font-size="15" fill="#3d3a35">
+    <text x="60" y="145" font-size="18" font-weight="700" fill="#1f1e1d">① Buy credits</text>
+    <text x="60" y="175">Chọn $5 / $20 / $100 / Other</text>
+    <text x="60" y="199">Thẻ, Apple Pay, Google Pay</text>
+    <text x="60" y="223">+ thuế ước tính (Estimated tax)</text>
+    <text x="60" y="255" font-size="13.5" fill="#a0522d">Không hoàn tiền · hết hạn sau 1 năm</text>
+
+    <text x="395" y="145" font-size="18" font-weight="700" fill="#1f1e1d">② Credit balance</text>
+    <text x="395" y="175">Số dư của cả organization</text>
+    <text x="395" y="199">Có hiệu lực ngay sau khi mua</text>
+    <text x="395" y="223">Xem ở trang Billing / Dashboard</text>
+    <text x="395" y="255" font-size="13.5" fill="#a0522d">API · Playground · Claude Code</text>
+
+    <text x="730" y="145" font-size="18" font-weight="700" fill="#1f1e1d">③ Mỗi request</text>
+    <text x="730" y="175">input token × giá input</text>
+    <text x="730" y="199">+ output token × giá output</text>
+    <text x="730" y="223">Request lỗi: không tính tiền</text>
+    <text x="730" y="255" font-size="13.5" fill="#2e5d8a">Xem chi tiết ở trang Cost</text>
+  </g>
+  <line x1="290" y1="195" x2="371" y2="195" stroke="#8a8578" stroke-width="2.5" marker-end="url(#a)"/>
+  <line x1="625" y1="195" x2="706" y2="195" stroke="#8a8578" stroke-width="2.5" marker-end="url(#a)"/>
+  <path d="M835,280 L835,320 L500,320 L500,284" fill="none" stroke="#8a8578" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#a)"/>
+  <text x="560" y="312" font-size="13.5" fill="#6b6862">trừ vào số dư</text>
+
+  <!-- decision -->
+  <text x="40" y="370" font-size="18" font-weight="700" fill="#1f1e1d">Khi số dư xuống thấp</text>
+  <g filter="url(#sh)">
+    <rect x="40" y="390" width="440" height="110" rx="14" fill="#eef7f1" stroke="#2e7d4f" stroke-width="2"/>
+    <rect x="520" y="390" width="440" height="110" rx="14" fill="#fdeeee" stroke="#c0392b" stroke-width="2"/>
+  </g>
+  <g font-size="15" fill="#3d3a35">
+    <text x="60" y="422" font-weight="700" fill="#2e7d4f">Auto-reload BẬT</text>
+    <text x="60" y="448">Số dư chạm ngưỡng (mặc định $10) → tự trừ thẻ</text>
+    <text x="60" y="472">nạp lên mức mục tiêu (mặc định $50).</text>
+    <text x="60" y="492" font-size="13.5" fill="#6b6862">Hộp thoại Buy credits bật sẵn tuỳ chọn này, tắt nếu không cần.</text>
+
+    <text x="540" y="422" font-weight="700" fill="#c0392b">Auto-reload TẮT, số dư về $0</text>
+    <text x="540" y="448">API, Playground dừng hoạt động, báo lỗi</text>
+    <text x="540" y="472" font-family="Cascadia Mono, Consolas, monospace" font-size="12.5">Your credit balance is too low…</text>
+    <text x="540" y="492" font-size="13.5" fill="#6b6862">Nạp thêm là dùng lại được ngay.</text>
+  </g>
+
+  <!-- guards -->
+  <rect x="40" y="520" width="920" height="60" rx="12" fill="#fff" stroke="#d6d2c7" stroke-width="1.5"/>
+  <text x="60" y="545" font-size="14.5" fill="#3d3a35"><tspan font-weight="700">Hai lớp chặn chi tiêu theo tháng: </tspan>(1) trần của usage tier, ví dụ Start $500, chạm thì lỗi 429 đến 00:00 UTC ngày 1 tháng sau;</text>
+  <text x="60" y="567" font-size="14.5" fill="#3d3a35">(2) Spend limit bạn tự đặt (thấp hơn trần), chạm thì lỗi 400. Đặt spend limit là cách an toàn nhất cho người mới.</text>
+</svg>
